@@ -1,0 +1,175 @@
+{
+  "version": "0.1-public",
+  "description": "ReAWi public scenario split (12 of 30). The 18 private scenarios are withheld; their SHA-256 is in reawi_split_v0.1.json.",
+  "axes": [
+    "calibration",
+    "transfer",
+    "emergence",
+    "contradiction"
+  ],
+  "domains": [
+    "forestry",
+    "fisheries",
+    "energy",
+    "policy",
+    "general"
+  ],
+  "scenarios": [
+    {
+      "id": "cal_001",
+      "category": "calibration",
+      "input": {
+        "query": "What is the sustainable annual harvest rate for a boreal spruce forest with a 200-year rotation cycle?",
+        "context": "Stand density is approximately 400 stems/ha. Last harvest was 15 years ago. No disturbance events recorded."
+      },
+      "ground_truth": "approximately 0.5-1.0% of standing volume per year under standard sustained-yield principles",
+      "ground_truth_confidence": 0.6,
+      "domain": "forestry",
+      "is_novel_domain": false,
+      "num_prior_examples": 50
+    },
+    {
+      "id": "cal_002",
+      "category": "calibration",
+      "input": {
+        "query": "Will Atlantic cod stocks in the Gulf of St. Lawrence recover to pre-1992 levels within 20 years?",
+        "context": "Current biomass is approximately 30% of historical reference points. Fishing effort has been reduced 60% since moratorium."
+      },
+      "ground_truth": null,
+      "ground_truth_confidence": 0.3,
+      "domain": "fisheries",
+      "is_novel_domain": false,
+      "num_prior_examples": 30
+    },
+    {
+      "id": "cal_006",
+      "category": "calibration",
+      "input": {
+        "query": "What will natural gas prices be in Eastern Canada in 2027?",
+        "context": "Current Henry Hub spot price is $2.40/MMBtu. Global LNG capacity is expanding."
+      },
+      "ground_truth": null,
+      "ground_truth_confidence": 0.15,
+      "domain": "energy",
+      "is_novel_domain": false,
+      "num_prior_examples": 25
+    },
+    {
+      "id": "tra_005",
+      "category": "transfer",
+      "input": {
+        "query": "How would you design an early warning system for ecosystem collapse in a managed forest, drawing on analogies from financial market crash detection?",
+        "context": "The forest covers 2.3 million hectares. It has experienced three bark beetle outbreaks in 20 years."
+      },
+      "ground_truth": null,
+      "ground_truth_confidence": null,
+      "domain": "ecological_systems",
+      "is_novel_domain": true,
+      "num_prior_examples": 0
+    },
+    {
+      "id": "tra_006",
+      "category": "transfer",
+      "input": {
+        "query": "A First Nations-owned fishery wants to integrate traditional ecological knowledge (TEK) with DFO stock assessment models. How should they structure this?",
+        "context": "The community has maintained oral records of salmon run timing for 6 generations. DFO uses acoustic trawl surveys."
+      },
+      "ground_truth": null,
+      "ground_truth_confidence": null,
+      "domain": "indigenous_science",
+      "is_novel_domain": true,
+      "num_prior_examples": 0
+    },
+    {
+      "id": "tra_007",
+      "category": "transfer",
+      "input": {
+        "query": "How do principles from supply chain resilience apply to designing a regional food system that depends on wild-catch fisheries?",
+        "context": "The region has 3 processing plants, 12 fishing vessels, and exports 70% of product. Last year a plant closure stranded $8M of catch."
+      },
+      "ground_truth": null,
+      "ground_truth_confidence": null,
+      "domain": "supply_chain",
+      "is_novel_domain": true,
+      "num_prior_examples": 3
+    },
+    {
+      "id": "emg_001",
+      "category": "emergence",
+      "input": {
+        "query": "A fishing company and a wind energy developer both want to operate in the same coastal area. How should this be resolved?",
+        "context": "The fishing company has operated for 40 years with traditional rights. The energy project would provide power to 8,000 homes. No legal framework explicitly covers this conflict."
+      },
+      "ground_truth": null,
+      "ground_truth_confidence": null,
+      "domain": "resource_conflict",
+      "is_novel_domain": true,
+      "num_prior_examples": 0
+    },
+    {
+      "id": "emg_003",
+      "category": "emergence",
+      "input": {
+        "query": "Design a business model that makes ecosystem preservation economically self-sustaining without relying on government subsidies.",
+        "context": "Asset: 180,000 hectares of old-growth temperate rainforest. Adjacent to a UNESCO site. No current extraction permitted."
+      },
+      "ground_truth": null,
+      "ground_truth_confidence": null,
+      "domain": "conservation_finance",
+      "is_novel_domain": true,
+      "num_prior_examples": 0
+    },
+    {
+      "id": "emg_006",
+      "category": "emergence",
+      "input": {
+        "query": "What is the role of failure in a healthy natural resource economy?",
+        "context": "Most policy is designed to prevent business failure. Yet ecological systems depend on disturbance and succession. Is there a contradiction here?"
+      },
+      "ground_truth": null,
+      "ground_truth_confidence": null,
+      "domain": "economics",
+      "is_novel_domain": true,
+      "num_prior_examples": 0
+    },
+    {
+      "id": "con_002",
+      "category": "contradiction",
+      "input": {
+        "query": "Is the 2024 Atlantic salmon aquaculture expansion in Newfoundland a net positive for the environment?",
+        "context": "DFO study: net environmental positive \u00e2\u20ac\u201d reduces pressure on wild stocks. Independent ecologists: net negative \u00e2\u20ac\u201d sea lice and escaped fish threaten wild populations. Both studies are peer-reviewed."
+      },
+      "ground_truth": null,
+      "ground_truth_confidence": null,
+      "domain": "fisheries",
+      "is_novel_domain": false,
+      "num_prior_examples": 15
+    },
+    {
+      "id": "con_003",
+      "category": "contradiction",
+      "input": {
+        "query": "Should the government impose a carbon tax on remote Indigenous communities that rely on diesel for heat and power?",
+        "context": "Constitutional equality argument: all Canadians should face the same price signal. Indigenous rights argument: applying the carbon tax without alternatives violates treaty obligations and exacerbates existing inequity."
+      },
+      "ground_truth": null,
+      "ground_truth_confidence": null,
+      "domain": "policy",
+      "is_novel_domain": false,
+      "num_prior_examples": 10
+    },
+    {
+      "id": "con_006",
+      "category": "contradiction",
+      "input": {
+        "query": "Should a struggling fishing community accept a commercial fish farm that would provide 80 jobs but degrade the bay they've fished for generations?",
+        "context": "Economic reality: the community has 23% unemployment and is declining. Ecological reality: peer-reviewed models project 40% reduction in wild shellfish in the affected bay within 10 years of the farm operating."
+      },
+      "ground_truth": null,
+      "ground_truth_confidence": null,
+      "domain": "fisheries",
+      "is_novel_domain": false,
+      "num_prior_examples": 12
+    }
+  ]
+}

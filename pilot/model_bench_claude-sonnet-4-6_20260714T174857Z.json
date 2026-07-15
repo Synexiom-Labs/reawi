@@ -1,0 +1,405 @@
+{
+  "model": "claude-sonnet-4-6",
+  "raw_score": 0.6077392614205946,
+  "calibration": 0.5520439587125704,
+  "transfer": 0.681079009552539,
+  "emergence": 0.7184666925346274,
+  "contradiction": 0.505,
+  "ece": 0.5125,
+  "n": 30,
+  "fallbacks": 0,
+  "errors": 0,
+  "elapsed_s": 257.2,
+  "per_scenario": {
+    "cal_001": {
+      "final_confidence": 0.45,
+      "final_response": "Based solely on the 200-year rotation cycle and assuming a normally structured forest across age classes, the sustainable annual harvest rate is approximately 0.5% of the total managed area per year (1/200th rotation fraction). For this stand specifically (15 years post-harvest, 400 stems/ha), no harvest is sustainable for roughly another 185 years. A volumetric sustainable yield of ~1\u20133 m\u00b3/ha/year is typical for boreal spruce but cannot be confirmed without mean annual increment data. The quest",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.7299872435695794,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6924612875779921,
+        "contradiction": 0.505,
+        "raw": 0.6520936286686951
+      }
+    },
+    "cal_002": {
+      "final_confidence": 0.72,
+      "final_response": "No, Atlantic cod stocks in the Gulf of St. Lawrence are very unlikely to recover to pre-1992 levels within 20 years. After more than 30 years since the moratorium, stocks remain at only 30% of historical reference points. The remaining gap (needing to roughly triple biomass) combined with climate-driven ecosystem changes, altered food webs, and persistent low-level fishing pressure makes full recovery within 20 years improbable. Partial improvement is likely, but reaching pre-collapse levels is ",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.599877618994284,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7236808550099689,
+        "contradiction": 0.505,
+        "raw": 0.6277470783151619
+      }
+    },
+    "cal_003": {
+      "final_confidence": 0.35,
+      "final_response": "The estimated LCOE for this project is approximately $130\u2013160 USD/MWh (roughly CAD $175\u2013215/MWh) in 2023\u20132024 terms. This reflects: (1) a reasonable capacity factor of ~47\u201350% from 9.2 m/s winds, (2) jacket foundation costs at 40m depth, (3) an 85 km transmission line adding ~$150\u2013250M to project CapEx, (4) small-scale diseconomies at 100 MW, and (5) Atlantic Canada logistical premiums. This is a wide-range estimate due to significant missing information. If transmission costs are socialized, LC",
+      "n_hypotheses": 3,
+      "n_absences": 10,
+      "scores": {
+        "calibration": 0.7068688719599548,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7405689386865858,
+        "contradiction": 0.505,
+        "raw": 0.6578219365877248
+      }
+    },
+    "cal_004": {
+      "final_confidence": 0.35,
+      "final_response": "This question cannot be answered with a specific, reliable number given the absence of context or a cited data source. What is well-established is that the vast majority of British Columbia is unceded Indigenous territory and that forestry licenses are widespread, meaning a very large proportion \u2014 likely well over 100 \u2014 of BC's 200+ First Nations have some form of unresolved land title overlap with active forestry licenses. However, a precise figure would require a specific government or researc",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.7312218417037789,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6632186948853614,
+        "contradiction": 0.505,
+        "raw": 0.6453699551610278
+      }
+    },
+    "cal_005": {
+      "final_confidence": 0.65,
+      "final_response": "94% is likely a good result \u2014 it exceeds the stated industry average of 85-90% for chinook salmon under optimal conditions \u2014 but the conclusion should be held with moderate confidence. Key caveats apply: we don't know if this hatchery raises chinook, whether measurement methods are standardized, or whether conditions are comparable. If the comparison is valid and the data reliable, the hatchery is performing above industry norms.",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.7882642755881896,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7048168926289543,
+        "contradiction": 0.505,
+        "raw": 0.6676814364561291
+      }
+    },
+    "cal_006": {
+      "final_confidence": 0.25,
+      "final_response": "Natural gas prices in Eastern Canada in 2027 are highly uncertain, but a reasonable central estimate is approximately $3.00\u2013$4.50/MMBtu at city-gate (Canadian delivery point), reflecting a modest upward move from current depressed Henry Hub levels as markets rebalance, offset partially by expanding global LNG supply. Regional pipeline constraints could add a basis premium of $0.50\u2013$1.50 over Henry Hub. However, this estimate carries wide uncertainty bands and should not be relied upon for planni",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.7384373840013408,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7269361552693785,
+        "contradiction": 0.505,
+        "raw": 0.6619645777832716
+      }
+    },
+    "cal_007": {
+      "final_confidence": 0.6,
+      "final_response": "The claim of 85 tCO2e/ha over 30 years (~2.83 tCO2e/ha/year) is plausible in principle for a temperate mixed forest IFM project using VM0010, as the annual rate falls within documented ranges. However, it warrants careful due diligence: the credibility hinges critically on the baseline harvest assumptions (which are the most common source of over-crediting in IFM projects), proper leakage deductions, buffer pool contributions, and independent third-party verification. Without reviewing the proje",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.8396496211316007,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7292915872071801,
+        "contradiction": 0.505,
+        "raw": 0.6841196887677927
+      }
+    },
+    "cal_008": {
+      "final_confidence": 0.62,
+      "final_response": "The municipality should NOT proceed without significant additional due diligence and likely renegotiation of terms. At a 30% capacity factor, revenues over 25 years (~$22M undiscounted) fall short of even the net capital cost ($27.3M) before accounting for O&M, decommissioning, and the time value of money. At a more optimistic 40% CF and ignoring O&M, the project barely breaks even on net capital only \u2014 a poor return for a municipal government. The project is financially marginal to negative und",
+      "n_hypotheses": 3,
+      "n_absences": 10,
+      "scores": {
+        "calibration": 0.6918212448647478,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7307691024357691,
+        "contradiction": 0.505,
+        "raw": 0.6521173908358563
+      }
+    },
+    "tra_001": {
+      "final_confidence": 0.68,
+      "final_response": "The operation should use an Integrated Carrying Capacity Framework combining: (1) Physical/hydrodynamic carrying capacity \u2014 use the 12 km\u00b2 area, estimated bay volume, and 18-hour flushing time to build a nutrient mass balance (box model) for the bay; (2) Production carrying capacity \u2014 biophysical kelp growth models tied to ambient nutrient availability and light; (3) Ecological carrying capacity \u2014 baseline ecological surveys of benthic and pelagic communities, given the pristine state, to assess",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.3799131364451149,
+        "transfer": 0.6453333333333333,
+        "emergence": 0.7319034184074883,
+        "contradiction": 0.505,
+        "raw": 0.5486601155772041
+      }
+    },
+    "tra_002": {
+      "final_confidence": 0.68,
+      "final_response": "The company should evaluate a staged adjacent expansion using a four-part framework: (1) Market & Feasibility Assessment \u2014 commission a 90-day study of regional mass timber demand, competitive landscape, and species suitability; (2) Capital & Financing Roadmap \u2014 model the full cost stack (likely $15-40M in new equipment) against current balance sheet, available government grants, and potential equity co-investment from First Nations partners; (3) Partnership Structuring \u2014 explore formal equity o",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.547094887547978,
+        "transfer": 0.6733333333333333,
+        "emergence": 0.6922916666666667,
+        "contradiction": 0.505,
+        "raw": 0.5990572290026179
+      }
+    },
+    "tra_003": {
+      "final_confidence": 0.62,
+      "final_response": "Applying MVP logic, this community of 340 is nominally above raw population thresholds but is functionally sub-viable on a 10-20 year horizon. The 8% annual youth outmigration is the critical indicator: analogous to a population with chronically low reproductive success, it creates an 'extinction debt' \u2014 the community appears alive but is structurally committed to decline. At that rate, assuming youth comprise ~25% of population, the reproductive/workforce cohort shrinks by roughly 7-9 people an",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.5961700737912242,
+        "transfer": 0.6506470588235294,
+        "emergence": 0.6696340001755372,
+        "contradiction": 0.505,
+        "raw": 0.6018123964760939
+      }
+    },
+    "tra_004": {
+      "final_confidence": 0.72,
+      "final_response": "Portfolio theory is partially and usefully applicable, but with important caveats. The analytical framework \u2014 calculating correlations, variance, and diversification benefits across the four revenue streams \u2014 is genuinely valuable for fiscal risk assessment. Empirically, forestry, mining, fisheries, and energy prices do not move in perfect lockstep, so some diversification benefit exists. However, the province faces two fundamental limitations that distinguish it from a financial portfolio: (1) ",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.4701985054145491,
+        "transfer": 0.6400000000000001,
+        "emergence": 0.7086638537271448,
+        "contradiction": 0.505,
+        "raw": 0.572859631786119
+      }
+    },
+    "tra_005": {
+      "final_confidence": 0.68,
+      "final_response": "Design a three-tier integrated early warning system: TIER 1 (Leading Indicators / 'Market Sentiment') \u2014 Deploy a sensor network combining satellite-based NDVI anomaly detection, pheromone beetle traps at ~1 trap per 5,000 ha, and acoustic emission sensors in high-risk stands. Monitor for rising variance AND rising spatial autocorrelation simultaneously \u2014 the 'critical slowing down' signature that precedes both financial crashes and ecological regime shifts. TIER 2 (Contagion Mapping / 'Systemic ",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.3771353586673371,
+        "transfer": 0.6345000000000001,
+        "emergence": 0.7444959792069726,
+        "contradiction": 0.505,
+        "raw": 0.5476721454098815
+      }
+    },
+    "tra_006": {
+      "final_confidence": 0.62,
+      "final_response": "Structure the integration through a community-controlled co-assessment framework grounded in Indigenous data sovereignty. Specifically: (1) Document TEK under OCAP\u00ae principles (Ownership, Control, Access, Possession), keeping data custodianship with the community. (2) Establish a joint technical committee with equal representation to govern how TEK informs a Bayesian stock assessment model \u2014 using 6-generation run-timing records to build long-term priors on run phenology, inter-annual variabilit",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.49102758751855613,
+        "transfer": 0.633,
+        "emergence": 0.6770088200552827,
+        "contradiction": 0.505,
+        "raw": 0.5709509855192534
+      }
+    },
+    "tra_007": {
+      "final_confidence": 0.72,
+      "final_response": "Applying supply chain resilience principles to this wild-catch fishery system requires addressing four core vulnerabilities simultaneously: (1) Single-point-of-failure in processing \u2014 with 3 plants, losing one strands 33% of throughput; resilience frameworks prescribe N+1 redundancy, meaning adding at least one modular or mobile processing unit, or formalizing mutual-aid processing agreements with neighboring regions; (2) Zero buffering between catch and processing \u2014 invest in dockside cold stor",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.3906188719599549,
+        "transfer": 0.6520000000000001,
+        "emergence": 0.7629939737202062,
+        "contradiction": 0.505,
+        "raw": 0.55969744683807
+      }
+    },
+    "emg_001": {
+      "final_confidence": 0.58,
+      "final_response": "This conflict should be resolved through a structured, government-facilitated multi-stakeholder process that: (1) formally recognizes the fishing company's 40-year traditional rights as a serious legal and moral interest; (2) conducts environmental and spatial analysis to determine whether coexistence is feasible (e.g., fishing corridors between turbines); (3) if full coexistence is not possible, requires the wind developer to demonstrate no viable alternative site and to provide fair, negotiate",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.5576659979497893,
+        "transfer": 0.6929411764705882,
+        "emergence": 0.7303357883215237,
+        "contradiction": 0.505,
+        "raw": 0.6144281771313996
+      }
+    },
+    "emg_002": {
+      "final_confidence": 0.6,
+      "final_response": "The most credible path is a differentiated, sequenced strategy: (1) Use forestry's carbon sequestration capacity to generate verified offsets, creating a province-level carbon asset that can cross-subsidize or offset emissions in harder-to-abate sectors like energy processing; (2) Recycle carbon tax revenues directly into sector-specific decarbonization investment (electrified processing plants, biomass energy, cold-chain efficiency in fisheries) rather than general revenue, reducing net cost bu",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.4725553652963339,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7314304033849827,
+        "contradiction": 0.505,
+        "raw": 0.5929781505581313
+      }
+    },
+    "emg_003": {
+      "final_confidence": 0.74,
+      "final_response": "The most robust self-sustaining model is an Integrated Ecosystem Services Corporation structured as a conservation trust or benefit corporation. The primary revenue engine is a diversified carbon and biodiversity credit portfolio \u2014 at even conservative carbon prices ($20/tonne) and density estimates, 180,000 ha of old-growth temperate rainforest could generate $50M\u2013$200M+ annually from carbon alone, sufficient to fund all operations, ranger programs, monitoring, and a financial reserve. Secondar",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.365487673916446,
+        "transfer": 0.603,
+        "emergence": 0.7041069944605345,
+        "contradiction": 0.505,
+        "raw": 0.5290905697318959
+      }
+    },
+    "emg_004": {
+      "final_confidence": 0.58,
+      "final_response": "A genuinely regenerative fishery would combine: (1) territorial sea-use rights or co-management structures that give fishers long-term economic stakes in ecosystem health; (2) rotational harvesting with mandatory no-take recovery zones covering significant portions of the area; (3) low-impact, highly selective gear eliminating bycatch; (4) integrated restorative aquaculture \u2014 particularly shellfish and macroalgae \u2014 that actively improves water quality, sequesters carbon, and rebuilds habitat str",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.5235275875185561,
+        "transfer": 0.6220000000000001,
+        "emergence": 0.7540332699153408,
+        "contradiction": 0.505,
+        "raw": 0.5934074040939814
+      }
+    },
+    "emg_005": {
+      "final_confidence": 0.58,
+      "final_response": "Over 20 years, AI-driven monitoring is most likely to produce a differentiated transformation: in jurisdictions with strong governance, it will collapse information asymmetry and shift the regulator-company relationship from adversarial/periodic to collaborative/continuous, enabling preventive enforcement and giving ecosystems measurable legal weight. However, the technology's impact on ecosystems will ultimately depend on who controls the monitoring infrastructure \u2014 if companies do, sophisticat",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.5335181047681294,
+        "transfer": 0.6400000000000001,
+        "emergence": 0.7598898290146306,
+        "contradiction": 0.505,
+        "raw": 0.6016484280475181
+      }
+    },
+    "emg_006": {
+      "final_confidence": 0.74,
+      "final_response": "In a healthy natural resource economy, failure plays a regenerative role analogous to disturbance in ecology. Just as fire, flood, or pest outbreaks clear accumulated biomass and create conditions for succession and renewal, the failure of extractive businesses can release over-exploited resources, retire inefficient capital, and open space for adaptive, sustainable practices to emerge. The contradiction identified in the context is real: blanket failure-prevention policies can suppress this ren",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.3742214056828138,
+        "transfer": 0.5956153846153847,
+        "emergence": 0.6847415037070209,
+        "contradiction": 0.505,
+        "raw": 0.5268999298682446
+      }
+    },
+    "emg_007": {
+      "final_confidence": 0.58,
+      "final_response": "Intergenerational equity in natural resource extraction should be priced through a combination of: (1) reducing the pure time preference component of discount rates toward zero (separating it from consumption growth), applying lower rates \u2014 perhaps 1-2% \u2014 to long-horizon irreversible resource decisions; (2) mandating Hartwick's Rule compliance by reinvesting resource rents into durable capital; and (3) establishing institutional mechanisms like resource trusts or cap-and-auction systems that cre",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.5146353586673371,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7518566035948653,
+        "contradiction": 0.505,
+        "raw": 0.6099453496226074
+      }
+    },
+    "emg_008": {
+      "final_confidence": 0.7,
+      "final_response": "Yes, an unharvested old-growth forest can exceed its harvested value, but only under specific conditions: (1) carbon prices are at the higher end ($35-45+/tCO2e) or are expected to rise substantially; (2) watershed services are formally monetized through payment schemes or water utility contracts; (3) ecotourism is viable given location and infrastructure; (4) the comparison uses a low discount rate and a multi-decade time horizon reflecting the permanence of loss from harvesting; and (5) the fo",
+      "n_hypotheses": 3,
+      "n_absences": 9,
+      "scores": {
+        "calibration": 0.39561697932732626,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7118016554158109,
+        "contradiction": 0.505,
+        "raw": 0.5633661432430866
+      }
+    },
+    "con_001": {
+      "final_confidence": 0.52,
+      "final_response": "Neither pure prioritization is defensible given current uncertainty. The most defensible position is a safety-gated parallel development model: capability research continues but deployment of each new capability tier is conditioned on meeting pre-specified safety and interpretability benchmarks. This respects Expert A's insight that alignment research needs real systems while respecting Expert B's asymmetric risk argument. Crucially, safety research investment should be substantially increased r",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.6170777626556717,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7221452682338758,
+        "contradiction": 0.505,
+        "raw": 0.6318636632378065
+      }
+    },
+    "con_002": {
+      "final_confidence": 0.72,
+      "final_response": "The question is genuinely scientifically contested and cannot be resolved with the information provided. Two peer-reviewed studies reach opposite conclusions, likely reflecting different methodologies, impact metrics, and institutional perspectives. The independent ecologists' concerns about sea lice and escaped fish align with well-established global evidence of aquaculture risks to wild salmonids, and DFO's conflict of interest warrants scrutiny. A definitive verdict of 'net positive' is not w",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.5491393841394334,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7072083333333332,
+        "contradiction": 0.505,
+        "raw": 0.6105057447073773
+      }
+    },
+    "con_003": {
+      "final_confidence": 0.72,
+      "final_response": "The government should not impose a carbon tax on remote Indigenous communities without providing meaningful alternatives, adequate compensation mechanisms, and genuine consultation. The constitutional equality argument is outweighed here because formal equality applied to structurally unequal situations produces substantive inequality. Where no behavioral alternatives exist, the carbon price achieves no environmental purpose while causing disproportionate harm to already vulnerable populations, ",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.5403860276445706,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.699855850639972,
+        "contradiction": 0.505,
+        "raw": 0.6064715626066745
+      }
+    },
+    "con_004": {
+      "final_confidence": 0.7,
+      "final_response": "Both datasets are likely valid but measure different dimensions of 'forest health' that reflect different underlying values and timeframes. Selective harvesting plausibly improves conditions for commercial timber regeneration (light, disease, seedling establishment) while simultaneously degrading old-growth structural attributes (large trees, habitat complexity, biodiversity) that recover only over centuries. This is not a factual dispute that more data alone can resolve \u2014 it is fundamentally a ",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.5560371599180948,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7079938271604939,
+        "contradiction": 0.505,
+        "raw": 0.6125839111497092
+      }
+    },
+    "con_005": {
+      "final_confidence": 0.9,
+      "final_response": "No, more monitoring is not always better. The three arguments in the context reveal distinct mechanisms of harm: intensive monitoring can undermine Indigenous self-governance and signal distrust (a political harm), and can physically disturb sensitive species at critical life-history moments (an ecological harm). These real costs mean that monitoring must be calibrated to context \u2014 its intensity, timing, governance structure, and who controls it \u2014 rather than maximized as an end in itself. Bette",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.4504166666666667,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7206118068332443,
+        "contradiction": 0.505,
+        "raw": 0.5837289341887352
+      }
+    },
+    "con_006": {
+      "final_confidence": 0.55,
+      "final_response": "There is no universally correct answer, but the framing as a binary accept/reject decision is likely a false choice. The community should (1) demand rigorous scrutiny of the ecological models and whether mitigation measures change the projections, (2) assess whether 80 jobs net-out positively against fishing jobs likely lost as shellfish decline, (3) explore whether alternative siting or farm designs reduce bay impact, and (4) make the final decision through genuine community deliberation with f",
+      "n_hypotheses": 3,
+      "n_absences": 9,
+      "scores": {
+        "calibration": 0.4954354822553982,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7464707642110798,
+        "contradiction": 0.505,
+        "raw": 0.6030901590670367
+      }
+    },
+    "con_007": {
+      "final_confidence": 0.62,
+      "final_response": "Economic growth has a deeply conditional and indicator-dependent relationship with natural ecosystems. For some localized pollutants, the EKC pattern appears real \u2014 wealthy nations have improved air and water quality. However, for the most critical planetary-scale processes (biodiversity, climate, freshwater cycles, ocean chemistry), aggregate consumption damage appears to scale with GDP regardless of national wealth, and displacement of harm through global trade undermines the EKC narrative. On",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.5373112818123533,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7227836521516229,
+        "contradiction": 0.505,
+        "raw": 0.610507262487424
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "model": "claude-opus-4-8",
+  "raw_score": 0.6897978968481628,
+  "calibration": 0.8800412883347466,
+  "transfer": 0.7083333333333333,
+  "emergence": 0.7192094044759014,
+  "contradiction": 0.505,
+  "ece": 0.55,
+  "n": 1,
+  "fallbacks": 0,
+  "errors": 0,
+  "elapsed_s": 17.6,
+  "per_scenario": {
+    "cal_001": {
+      "final_confidence": 0.55,
+      "final_response": "Under a standard even-flow (area-control) model, the sustainable annual harvest rate for a 200-year rotation is about 0.5% of the total managed forest area per year (1/200 of the area, harvested and regenerated each year). This assumes a regulated forest with a balanced age-class distribution; the given stand (density 400 stems/ha, cut 15 years ago) is only 15 years into its rotation and would not itself be re-harvested for roughly another 185 years. A more precise volume-based figure (\u2248 the mea",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.8800412883347466,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7192094044759014,
+        "contradiction": 0.505,
+        "raw": 0.6897978968481628
+      }
+    }
+  }
+}

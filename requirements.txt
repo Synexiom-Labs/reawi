@@ -1,0 +1,4 @@
+anthropic>=0.75
+openai>=2.0
+numpy
+python-dotenv

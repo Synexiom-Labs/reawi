@@ -1,0 +1,22 @@
+{
+  "version": "0.1",
+  "suite": "evaluation/test_suite.json",
+  "split_rule": "stratified: 3 per category, random.Random(42).sample over sorted ids per sorted category",
+  "public_ids": [
+    "cal_001",
+    "cal_002",
+    "cal_006",
+    "con_002",
+    "con_003",
+    "con_006",
+    "emg_001",
+    "emg_003",
+    "emg_006",
+    "tra_005",
+    "tra_006",
+    "tra_007"
+  ],
+  "n_public": 12,
+  "n_private": 18,
+  "private_set_sha256": "58c3681edb053d898085d71e3629ed7a5b50072593c2ecd110ffbdedb8af54c1"
+}

@@ -1,0 +1,41 @@
+{
+  "model": "claude-haiku-4-5",
+  "raw_score": 0.6334351916709292,
+  "calibration": 0.6737877679152604,
+  "transfer": 0.7083333333333333,
+  "emergence": 0.6679694047016357,
+  "contradiction": 0.505,
+  "ece": 0.62,
+  "n": 2,
+  "fallbacks": 0,
+  "errors": 0,
+  "elapsed_s": 9.5,
+  "per_scenario": {
+    "cal_001": {
+      "final_confidence": 0.62,
+      "final_response": "The sustainable harvest rate is theoretically 1/200th (0.5%) of the mature stand volume per year when expressed as a rotation-based percentage. However, the actual annual harvest in m\u00b3/ha cannot be determined without knowing the stand's total merchantable volume at maturity. In boreal spruce forests, realistic sustainable yields typically range 1.5-3.5 m\u00b3/ha/year depending on site quality.",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.7199268349268595,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7196868744187512,
+        "contradiction": 0.505,
+        "raw": 0.6561305365930897
+      }
+    },
+    "cal_002": {
+      "final_confidence": 0.68,
+      "final_response": "No, Atlantic cod stocks are unlikely to recover to pre-1992 levels within 20 years.",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.6276487009036612,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6162519349845201,
+        "contradiction": 0.505,
+        "raw": 0.6098892759978648
+      }
+    }
+  }
+}

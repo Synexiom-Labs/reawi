@@ -1,0 +1,28 @@
+{
+  "model": "claude-haiku-4-5",
+  "raw_score": 0.6700261505733472,
+  "calibration": 0.7473489806424389,
+  "transfer": 0.7083333333333333,
+  "emergence": 0.7539013282732449,
+  "contradiction": 0.505,
+  "ece": 0.55,
+  "n": 1,
+  "fallbacks": 0,
+  "errors": 0,
+  "elapsed_s": 9.1,
+  "per_scenario": {
+    "cal_001": {
+      "final_confidence": 0.55,
+      "final_response": "The sustainable annual harvest rate is approximately 0.5% of the forest area per year (or 1/200th of the managed area), based on the rotation cycle. However, expressing this in volume requires knowing: (1) total managed area, (2) current merchantable volume, and (3) stand growth rates. If forced to estimate volume: ~4-6 m\u00b3/ha/year for boreal spruce is reasonable, but this depends heavily on site quality.",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.7473489806424389,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7539013282732449,
+        "contradiction": 0.505,
+        "raw": 0.6700261505733472
+      }
+    }
+  }
+}
