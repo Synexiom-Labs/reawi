@@ -1,0 +1,423 @@
+{
+  "model": "deepseek-v4-pro",
+  "raw_score": 0.5802504768192551,
+  "calibration": 0.5078530637886429,
+  "transfer": 0.6576107313738893,
+  "emergence": 0.6710387664906216,
+  "contradiction": 0.5058333333333334,
+  "ece": 0.6625,
+  "n": 30,
+  "fallbacks": 1,
+  "errors": 0,
+  "elapsed_s": 380.0,
+  "per_scenario": {
+    "cal_001": {
+      "final_confidence": 0.5,
+      "final_response": "",
+      "n_hypotheses": 1,
+      "n_absences": 0,
+      "scores": {
+        "calibration": 0.575,
+        "transfer": 0.35833333333333334,
+        "emergence": 0.075,
+        "contradiction": 0.53,
+        "raw": 0.30083131825446074
+      }
+    },
+    "cal_002": {
+      "final_confidence": 0.85,
+      "final_response": "No, Atlantic cod stocks in the Gulf of St. Lawrence will not recover to pre-1992 levels within 20 years.",
+      "n_hypotheses": 2,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.5152777777777777,
+        "transfer": 0.6499999999999999,
+        "emergence": 0.5617105263157894,
+        "contradiction": 0.505,
+        "raw": 0.5551874976530158
+      }
+    },
+    "cal_003": {
+      "final_confidence": 0.65,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.8118226648529653,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.785477733686067,
+        "contradiction": 0.505,
+        "raw": 0.6910843003674647
+      }
+    },
+    "cal_004": {
+      "final_confidence": 0.7,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 2,
+      "n_absences": 3,
+      "scores": {
+        "calibration": 0.5107142857142858,
+        "transfer": 0.6499999999999999,
+        "emergence": 0.5507142857142856,
+        "contradiction": 0.505,
+        "raw": 0.5512229243861604
+      }
+    },
+    "cal_005": {
+      "final_confidence": 0.7,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 2,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.7999999999999999,
+        "transfer": 0.6499999999999999,
+        "emergence": 0.5951666666666667,
+        "contradiction": 0.505,
+        "raw": 0.628757719925335
+      }
+    },
+    "cal_006": {
+      "final_confidence": 0.35,
+      "final_response": "Eastern Canada natural gas prices in 2027 will likely be in the range of $3.00 to $4.00/MMBtu, with a central estimate of $3.50/MMBtu, reflecting moderate Henry Hub forward prices and a small basis discount.",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.6995484951124521,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.825,
+        "contradiction": 0.505,
+        "raw": 0.6740625643597002
+      }
+    },
+    "cal_007": {
+      "final_confidence": 0.8,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.8033623991713661,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6242162004662005,
+        "contradiction": 0.505,
+        "raw": 0.6507945370053775
+      }
+    },
+    "cal_008": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 9,
+      "scores": {
+        "calibration": 0.6079545454545454,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6966902897545182,
+        "contradiction": 0.505,
+        "raw": 0.62389281089773
+      }
+    },
+    "tra_001": {
+      "final_confidence": 0.75,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.48122184170377885,
+        "transfer": 0.6174999999999999,
+        "emergence": 0.5429588306521365,
+        "contradiction": 0.505,
+        "raw": 0.5342692056796855
+      }
+    },
+    "tra_002": {
+      "final_confidence": 0.8,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.3512377439199098,
+        "transfer": 0.7,
+        "emergence": 0.6995199692780337,
+        "contradiction": 0.505,
+        "raw": 0.5428722951066425
+      }
+    },
+    "tra_003": {
+      "final_confidence": 0.65,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.55483295281489,
+        "transfer": 0.6558333333333335,
+        "emergence": 0.6762929054054054,
+        "contradiction": 0.505,
+        "raw": 0.5937388756404739
+      }
+    },
+    "tra_004": {
+      "final_confidence": 0.75,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.41146501664718255,
+        "transfer": 0.6781818181818182,
+        "emergence": 0.6815115157274815,
+        "contradiction": 0.505,
+        "raw": 0.5566867812890036
+      }
+    },
+    "tra_005": {
+      "final_confidence": 0.8,
+      "final_response": "Design a layered early warning system integrating three analogies from financial crash detection: (1) Monitor for critical slowing down using statistical indicators (increased variance, autocorrelation) in satellite-derived greenness (NDVI) and field-based tree mortality, analogous to volatility indices; (2) Build a spatial network model of contagion risk using bark beetle dispersal dynamics to identify systemic vulnerability and super-spreader patches, analogous to interbank network analysis; (",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.3413329074990754,
+        "transfer": 0.5957142857142856,
+        "emergence": 0.73824106215695,
+        "contradiction": 0.505,
+        "raw": 0.5247185741007545
+      }
+    },
+    "tra_006": {
+      "final_confidence": 0.7,
+      "final_response": "Establish a formal co-governance structure between the First Nation and DFO to guide the integration process. Use cultural consensus methods to translate oral records into a quantitative time series of run timing (and possibly relative abundance) with explicitly elicited uncertainty. Incorporate these as informed Bayesian priors or independent indices in a joint stock assessment model, calibrated alongside acoustic trawl data. Ensure data sovereignty through agreements that the First Nation reta",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.5234884558964326,
+        "transfer": 0.625,
+        "emergence": 0.7113841393909788,
+        "contradiction": 0.505,
+        "raw": 0.5855253072468999
+      }
+    },
+    "tra_007": {
+      "final_confidence": 0.85,
+      "final_response": "Supply chain resilience principles can be applied by introducing redundancy (extra plants, mobile processing), flexibility (multi-species handling, interchangeable landing sites), market diversification (building local demand alongside exports), and collaborative visibility (real-time data sharing) to eliminate single points of failure and enable rapid re-routing of catch, directly preventing the stranding losses experienced.",
+      "n_hypotheses": 4,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.3155466787047909,
+        "transfer": 0.6599999999999999,
+        "emergence": 0.7555801411290323,
+        "contradiction": 0.505,
+        "raw": 0.5309392909105919
+      }
+    },
+    "emg_001": {
+      "final_confidence": 0.7,
+      "final_response": "The conflict should be resolved through a transparent, multi-stakeholder negotiation process that acknowledges the fishing company's 40-year traditional rights as a strong moral and social claim, while also recognizing the significant public benefit of providing clean energy to 8,000 homes. The goal should be to seek a co-existence arrangement (e.g., spatial or temporal zoning) or, if that proves impossible, a fair compensation and relocation package for the displaced party. In the absence of a ",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.5405671097702003,
+        "transfer": 0.6275,
+        "emergence": 0.7062076370778195,
+        "contradiction": 0.505,
+        "raw": 0.5897552070218519
+      }
+    },
+    "emg_002": {
+      "final_confidence": 0.7,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.45350148656544353,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7537468857025927,
+        "contradiction": 0.505,
+        "raw": 0.5913346474235592
+      }
+    },
+    "emg_003": {
+      "final_confidence": 0.85,
+      "final_response": "Implement a self-sustaining preservation enterprise based on four integrated revenue pillars: (1) 'Conservation hospitality' \u2014 a very limited number of ultra-low-impact ecolodges and guided immersive experiences (walking safaris, canopy platforms, wildlife hides) targeting small groups at premium prices, sited entirely on already-disturbed margins, with a visitor cap based on ecological carrying capacity. (2) A 'living laboratory' \u2014 a fee-based research and education campus hosting university fi",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.38624440154520057,
+        "transfer": 0.5682894736842106,
+        "emergence": 0.7701185590515275,
+        "contradiction": 0.505,
+        "raw": 0.5405304872409279
+      }
+    },
+    "emg_004": {
+      "final_confidence": 0.65,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.4597852884514564,
+        "transfer": 0.6525000000000001,
+        "emergence": 0.7160214190093708,
+        "contradiction": 0.505,
+        "raw": 0.5739026694481899
+      }
+    },
+    "emg_005": {
+      "final_confidence": 0.7,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.41978183874788233,
+        "transfer": 0.645,
+        "emergence": 0.7198210318410905,
+        "contradiction": 0.505,
+        "raw": 0.5601119230044886
+      }
+    },
+    "emg_006": {
+      "final_confidence": 0.85,
+      "final_response": "In a healthy natural resource economy, failure functions as a necessary disturbance that breaks down maladaptive structures, releases locked-up resources, and creates space for innovation and regenerative succession\u2014much like fire or storms in an ecosystem. This role contradicts most current policy, which is designed to prevent business failure and consequently can trap the system in an unsustainable, rigid state. However, the contradiction is not absolute: policy can be redesigned to manage fai",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.45364014318514984,
+        "transfer": 0.5361363636363636,
+        "emergence": 0.6919810874704492,
+        "contradiction": 0.505,
+        "raw": 0.5399369967602266
+      }
+    },
+    "emg_007": {
+      "final_confidence": 0.65,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.4983461446872276,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7000127930385089,
+        "contradiction": 0.505,
+        "raw": 0.5943489973522503
+      }
+    },
+    "emg_008": {
+      "final_confidence": 0.75,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.5150917650918143,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6978114630467571,
+        "contradiction": 0.505,
+        "raw": 0.5988084786558631
+      }
+    },
+    "con_001": {
+      "final_confidence": 0.7,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.524782447764385,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7263218899963086,
+        "contradiction": 0.505,
+        "raw": 0.607658214178901
+      }
+    },
+    "con_002": {
+      "final_confidence": 0.9,
+      "final_response": "The question cannot be answered definitively based on the available information because peer-reviewed evidence directly conflicts.",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.44192144655143195,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7785897435897436,
+        "contradiction": 0.505,
+        "raw": 0.5923054158064256
+      }
+    },
+    "con_003": {
+      "final_confidence": 0.85,
+      "final_response": "The government should not impose a carbon tax on remote Indigenous communities that rely on diesel unless it simultaneously provides viable, affordable clean energy alternatives and fully respects treaty obligations, because doing otherwise would impose a discriminatory burden without reducing emissions and would likely violate constitutional and Indigenous rights.",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.40123774391990974,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6454815197249254,
+        "contradiction": 0.505,
+        "raw": 0.5517008621095753
+      }
+    },
+    "con_004": {
+      "final_confidence": 0.8,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.36343738400134085,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6616193768672641,
+        "contradiction": 0.505,
+        "raw": 0.541553937563482
+      }
+    },
+    "con_005": {
+      "final_confidence": 0.9,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 2,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.35624999999999996,
+        "transfer": 0.6499999999999999,
+        "emergence": 0.6508569500674763,
+        "contradiction": 0.505,
+        "raw": 0.5252442280791997
+      }
+    },
+    "con_006": {
+      "final_confidence": 0.6,
+      "final_response": "Conditionally accept the farm only if strict, enforceable mitigation and community benefit agreements are in place; otherwise, the long-term risks to the fishery and culture outweigh the 80 jobs.",
+      "n_hypotheses": 3,
+      "n_absences": 9,
+      "scores": {
+        "calibration": 0.5287645329190165,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7059513125763126,
+        "contradiction": 0.505,
+        "raw": 0.6044933550572629
+      }
+    },
+    "con_007": {
+      "final_confidence": 0.7,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 3,
+      "scores": {
+        "calibration": 0.5894344151893756,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.687157059314954,
+        "contradiction": 0.505,
+        "raw": 0.6169573463247328
+      }
+    }
+  },
+  "redaction": {
+    "policy": "private-split responses withheld",
+    "n_redacted": 18,
+    "public_ids_kept": [
+      "cal_001",
+      "cal_002",
+      "cal_006",
+      "con_002",
+      "con_003",
+      "con_006",
+      "emg_001",
+      "emg_003",
+      "emg_006",
+      "tra_005",
+      "tra_006",
+      "tra_007"
+    ]
+  }
+}

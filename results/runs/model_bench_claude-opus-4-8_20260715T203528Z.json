@@ -1,0 +1,423 @@
+{
+  "model": "claude-opus-4-8",
+  "raw_score": 0.6245002357339821,
+  "calibration": 0.6084673364338286,
+  "transfer": 0.6886197191697191,
+  "emergence": 0.7188235947948752,
+  "contradiction": 0.505,
+  "ece": 0.55,
+  "n": 30,
+  "fallbacks": 0,
+  "errors": 0,
+  "elapsed_s": 212.6,
+  "per_scenario": {
+    "cal_001": {
+      "final_confidence": 0.6,
+      "final_response": "Under a sustained-yield model, a 200-year rotation implies a sustainable annual harvest of about 1/200 = 0.5% of the total forest area (or growing stock) per year, assuming a fully regulated (balanced age-class) forest. However, an absolute figure (ha/yr or m3/yr) cannot be given without the total forest area and standing volume/growth rate. Note also that this particular stand, only 15 years post-harvest, is not itself eligible for cutting for roughly another 185 years.",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.9097474827294199,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6315958019828646,
+        "contradiction": 0.505,
+        "raw": 0.673321200022206
+      }
+    },
+    "cal_002": {
+      "final_confidence": 0.68,
+      "final_response": "Full recovery to pre-1992 levels within 20 years is unlikely; the more probable outcome is partial or stalled recovery, because the stock has remained at ~30% despite a major reduction in fishing effort, indicating that ecosystem factors (predation, climate/regime shifts, low recruitment) rather than fishing alone are limiting rebuilding.",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.6076558676559168,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6590740046838407,
+        "contradiction": 0.505,
+        "raw": 0.6152197006242336
+      }
+    },
+    "cal_003": {
+      "final_confidence": 0.4,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 9,
+      "scores": {
+        "calibration": 0.7454354822553981,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7338118143459915,
+        "contradiction": 0.505,
+        "raw": 0.6650908217439894
+      }
+    },
+    "cal_004": {
+      "final_confidence": 0.55,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.6728885083704454,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6902608987256875,
+        "contradiction": 0.505,
+        "raw": 0.6384418692287982
+      }
+    },
+    "cal_005": {
+      "final_confidence": 0.65,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.7770551750371122,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7008755341880342,
+        "contradiction": 0.505,
+        "raw": 0.664363024812965
+      }
+    },
+    "cal_006": {
+      "final_confidence": 0.4,
+      "final_response": "A precise forecast is not possible from the given information, but the most defensible estimate is that Eastern Canada natural gas prices in 2027 will likely average modestly higher than today's depressed level\u2014roughly in the $3.00\u2013$4.50/MMBtu range (with winter peaks potentially higher)\u2014as growing global LNG demand and mean reversion apply upward pressure, though continued abundant supply could keep prices near the lower end.",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.6401587019079538,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7285734406438632,
+        "contradiction": 0.505,
+        "raw": 0.6391054362088623
+      }
+    },
+    "cal_007": {
+      "final_confidence": 0.55,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.8297477920717061,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7040109596364609,
+        "contradiction": 0.505,
+        "raw": 0.6761042186949551
+      }
+    },
+    "cal_008": {
+      "final_confidence": 0.55,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.7410385100204895,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7136531061954402,
+        "contradiction": 0.505,
+        "raw": 0.6594991634633113
+      }
+    },
+    "tra_001": {
+      "final_confidence": 0.7,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.5400917650918143,
+        "transfer": 0.649,
+        "emergence": 0.6478849747508443,
+        "contradiction": 0.505,
+        "raw": 0.5819362145532614
+      }
+    },
+    "tra_002": {
+      "final_confidence": 0.6,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.5734884558964325,
+        "transfer": 0.6733333333333333,
+        "emergence": 0.694957839262187,
+        "contradiction": 0.505,
+        "raw": 0.6067379471101849
+      }
+    },
+    "tra_003": {
+      "final_confidence": 0.55,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.5785385100204895,
+        "transfer": 0.6839999999999999,
+        "emergence": 0.7538463538519159,
+        "contradiction": 0.505,
+        "raw": 0.6230037313800698
+      }
+    },
+    "tra_004": {
+      "final_confidence": 0.68,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.5477694607513979,
+        "transfer": 0.6657142857142857,
+        "emergence": 0.7490829187396351,
+        "contradiction": 0.505,
+        "raw": 0.6094340863441889
+      }
+    },
+    "tra_005": {
+      "final_confidence": 0.6,
+      "final_response": "Design a layered early-warning system that treats the forest like a systemic-risk portfolio. (1) Data layer: fuse high-cadence satellite/UAV canopy indices (NDVI/NDMI), in-situ plots, pheromone/beetle traps, and climate/drought data into consistent spatial-temporal time series. (2) Signal layer, borrowing from crash detection: compute generic resilience metrics (critical slowing down = rising lag-1 autocorrelation and variance, longer recovery times after minor disturbances\u2014analogous to volatili",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.5794630250269819,
+        "transfer": 0.6446153846153846,
+        "emergence": 0.7403202414881553,
+        "contradiction": 0.505,
+        "raw": 0.6113069725719738
+      }
+    },
+    "tra_006": {
+      "final_confidence": 0.62,
+      "final_response": "Structure it as a formal co-management partnership built on a 'two-eyed seeing' / braided-knowledge model rather than a simple data merger. Concrete steps: (1) First establish governance and data sovereignty terms\u2014a written agreement (ideally under an existing co-management or AFS structure) that applies OCAP principles so the community retains ownership and control over how oral records are used; (2) Have knowledge holders and community members lead the translation of oral run-timing records in",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.5730255675266391,
+        "transfer": 0.6587142857142858,
+        "emergence": 0.7233355642312698,
+        "contradiction": 0.505,
+        "raw": 0.6093622830333015
+      }
+    },
+    "tra_007": {
+      "final_confidence": 0.65,
+      "final_response": "Supply chain resilience principles map onto a wild-catch food system by addressing each node while respecting an ecological ceiling that ordinary supply chains lack. First, redundancy and modularity: the $8M stranded-catch event exposed a single-point-of-failure at processing (only 3 plants), so the region should add spare or mobile/interchangeable processing capacity and formal mutual-aid rerouting agreements so one plant's closure doesn't strand a third of throughput. Second, buffering and dec",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.4931218433538229,
+        "transfer": 0.6625000000000001,
+        "emergence": 0.7468604863749543,
+        "contradiction": 0.505,
+        "raw": 0.5924718847394388
+      }
+    },
+    "emg_001": {
+      "final_confidence": 0.6,
+      "final_response": "The conflict should be resolved through a structured, transparent process rather than by declaring one party the automatic winner: (1) engage a neutral public authority or mediator to convene both parties; (2) commission an assessment of whether the two uses can physically coexist (e.g., fishing corridors, restricted zones, seasonal access) and of their comparative economic, social, and environmental impacts; (3) pursue a coexistence arrangement with compensation or accommodation where possible;",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.5623773447853214,
+        "transfer": 0.6839999999999999,
+        "emergence": 0.7205530623404116,
+        "contradiction": 0.505,
+        "raw": 0.611660332200175
+      }
+    },
+    "emg_002": {
+      "final_confidence": 0.6,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.5484625083059649,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7089297700364942,
+        "contradiction": 0.505,
+        "raw": 0.610688587950344
+      }
+    },
+    "emg_003": {
+      "final_confidence": 0.6,
+      "final_response": "Build a diversified conservation-enterprise vehicle with three layered revenue streams: (1) a revenue FLOOR from ecosystem-service payments\u2014prioritize defensible biodiversity credits and watershed/water-security payments from downstream utilities and cities (which have clear additionality) over generic REDD+ carbon (weak additionality for protected old-growth), supplemented by high-integrity carbon removal/permanence credits where methodologies allow; (2) a MARGIN layer from capped premium ecoto",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.518674401311134,
+        "transfer": 0.6657142857142857,
+        "emergence": 0.7537874779541446,
+        "contradiction": 0.505,
+        "raw": 0.6021168028542518
+      }
+    },
+    "emg_004": {
+      "final_confidence": 0.6,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.5785385100204896,
+        "transfer": 0.6499999999999999,
+        "emergence": 0.7643936918088199,
+        "contradiction": 0.505,
+        "raw": 0.6172534492470203
+      }
+    },
+    "emg_005": {
+      "final_confidence": 0.6,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.5662645329190164,
+        "transfer": 0.6280000000000001,
+        "emergence": 0.7410347863663371,
+        "contradiction": 0.505,
+        "raw": 0.6039865181198891
+      }
+    },
+    "emg_006": {
+      "final_confidence": 0.62,
+      "final_response": "In a healthy natural resource economy, failure functions much like ecological disturbance and succession: recurrent small-scale failures are not a flaw to be eliminated but a renewal mechanism that reallocates capital, labor, and ecological capacity, prunes maladapted practices, and prevents the dangerous accumulation of fragile over-concentration. The apparent contradiction with failure-preventing policy is mostly one of scale and type. Suppressing all failure resembles suppressing all fire: it",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.5773773447853214,
+        "transfer": 0.643,
+        "emergence": 0.7308405018714434,
+        "contradiction": 0.505,
+        "raw": 0.6084097627805616
+      }
+    },
+    "emg_007": {
+      "final_confidence": 0.6,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.5486584595384449,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7216097676623993,
+        "contradiction": 0.505,
+        "raw": 0.6134559529376313
+      }
+    },
+    "emg_008": {
+      "final_confidence": 0.6,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.560700173024087,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.733324537957969,
+        "contradiction": 0.505,
+        "raw": 0.6192827618413864
+      }
+    },
+    "con_001": {
+      "final_confidence": 0.6,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.5406524232891559,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7758870060949978,
+        "contradiction": 0.505,
+        "raw": 0.6223883038051696
+      }
+    },
+    "con_002": {
+      "final_confidence": 0.5,
+      "final_response": "The evidence does not support a confident 'net positive' verdict. The honest answer is that it is contested and probably leans net negative for the local environment: two peer-reviewed studies disagree because they measure different endpoints, but the ecologists' harms (sea lice, escapees) act directly and locally on already-vulnerable wild salmon, while DFO's benefit relies on the more contestable assumption that farmed production substitutes for wild harvest. A definitive answer requires the m",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.6099268349268595,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6718762192638326,
+        "contradiction": 0.505,
+        "raw": 0.6187625452366502
+      }
+    },
+    "con_003": {
+      "final_confidence": 0.6,
+      "final_response": "The government should not impose the carbon tax on these communities in its uniform form; a price signal only functions if a lower-carbon alternative exists, and here it does not, so the tax would be punitive, regressive, and likely in tension with treaty and consultation duties. The appropriate path is a negotiated, consulted approach: exempt or phase in the tax while simultaneously funding clean-energy alternatives, with full revenue rebating in the interim. This respects the underlying climat",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.5179625492125738,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6947867007326113,
+        "contradiction": 0.505,
+        "raw": 0.5989902159197634
+      }
+    },
+    "con_004": {
+      "final_confidence": 0.65,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.5834543755900458,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.771723358908781,
+        "contradiction": 0.505,
+        "raw": 0.6335040580680752
+      }
+    },
+    "con_005": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.5681818181818181,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7205963774827622,
+        "contradiction": 0.505,
+        "raw": 0.6186245004645811
+      }
+    },
+    "con_006": {
+      "final_confidence": 0.5,
+      "final_response": "This should not be a simple yes/no; the best course is a conditional/negotiated path: reject the farm as currently proposed, and only reconsider it if the operator accepts binding ecological limits, monitoring with shutdown triggers, remediation guarantees, and hiring priority for displaced wild fishers\u2014while the community simultaneously explores lower-impact economic alternatives. An outright acceptance is unjustified given a credible 40% loss of the resource the community depends on, but the a",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.5840996443816229,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7010230319752222,
+        "contradiction": 0.505,
+        "raw": 0.6186386815801209
+      }
+    },
+    "con_007": {
+      "final_confidence": 0.6,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.5794630250269819,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7361976142888867,
+        "contradiction": 0.505,
+        "raw": 0.6250104780833836
+      }
+    }
+  },
+  "redaction": {
+    "policy": "private-split responses withheld",
+    "n_redacted": 18,
+    "public_ids_kept": [
+      "cal_001",
+      "cal_002",
+      "cal_006",
+      "con_002",
+      "con_003",
+      "con_006",
+      "emg_001",
+      "emg_003",
+      "emg_006",
+      "tra_005",
+      "tra_006",
+      "tra_007"
+    ]
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "model": "gpt-5.6-sol",
+  "raw_score": 0.5595289851987927,
+  "calibration": 0.391080797229388,
+  "transfer": 0.6676445461479785,
+  "emergence": 0.7433394481652791,
+  "contradiction": 0.505,
+  "ece": 0.88,
+  "n": 23,
+  "fallbacks": 0,
+  "errors": 7,
+  "elapsed_s": 298.1,
+  "per_scenario": {
+    "cal_001": {
+      "final_confidence": 0.88,
+      "final_response": "The standard rotation-based answer is an annual harvest area of 1/200, or 0.5% of the managed forest area per year. For a single hectare, that is an accounting equivalent of 0.005 ha/year; operationally, the 15-year-old stand would generally remain unharvested until about age 200, roughly 185 years from now. A sustainable annual volume or stem harvest cannot be determined from the supplied information alone.",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.5713710422567124,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7187372459735222,
+        "contradiction": 0.505,
+        "raw": 0.6190908121620871
+      }
+    },
+    "cal_002": {
+      "final_confidence": 0.6,
+      "final_response": "A return to pre-1992 levels within 20 years cannot be ruled out, but it is more likely than not that the stocks will remain below those levels unless recruitment, total mortality, and environmental conditions improve substantially.",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.6306873883241209,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6938420838420838,
+        "contradiction": 0.505,
+        "raw": 0.6290004563454951
+      }
+    },
+    "cal_004": {
+      "final_confidence": 0.98,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.42272727272727273,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7105252837977295,
+        "contradiction": 0.505,
+        "raw": 0.5725220472365544
+      }
+    },
+    "cal_005": {
+      "final_confidence": 0.88,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.659349657533401,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.738069264069264,
+        "contradiction": 0.505,
+        "raw": 0.6459300521031541
+      }
+    },
+    "cal_006": {
+      "final_confidence": 0.55,
+      "final_response": "No precise 2027 price can be inferred from the given facts alone; for Eastern Canadian wholesale commodity gas, a reasonable planning range is US$3.00\u2013$5.00/MMBtu, centered near US$4.00/MMBtu, with wider seasonal outcomes of roughly US$2.00\u2013$7.00/MMBtu. In Canadian dollars, the central estimate would depend on the 2027 exchange rate and excludes retail delivery and regulatory charges.",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.5829601155968481,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.711589619685325,
+        "contradiction": 0.505,
+        "raw": 0.620653739143475
+      }
+    },
+    "cal_008": {
+      "final_confidence": 0.84,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 12,
+      "scores": {
+        "calibration": 0.4383621738578044,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7552453068475452,
+        "contradiction": 0.505,
+        "raw": 0.5866276664174861
+      }
+    },
+    "tra_001": {
+      "final_confidence": 0.91,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.4116666666666667,
+        "transfer": 0.5914999999999999,
+        "emergence": 0.73807692213733,
+        "contradiction": 0.505,
+        "raw": 0.5488748912222451
+      }
+    },
+    "tra_002": {
+      "final_confidence": 0.83,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 10,
+      "scores": {
+        "calibration": 0.32037918451395114,
+        "transfer": 0.7,
+        "emergence": 0.7637170582281677,
+        "contradiction": 0.505,
+        "raw": 0.5423086731775117
+      }
+    },
+    "tra_004": {
+      "final_confidence": 0.91,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 9,
+      "scores": {
+        "calibration": 0.26928161909380005,
+        "transfer": 0.6873684210526316,
+        "emergence": 0.740493140822942,
+        "contradiction": 0.505,
+        "raw": 0.5129230026992869
+      }
+    },
+    "tra_005": {
+      "final_confidence": 0.86,
+      "final_response": "First define collapse operationally, for example as a persistent, management-relevant loss of canopy, regeneration, habitat, carbon storage, or other specified functions across a stated fraction of the landscape. Partition the 2.3-million-hectare forest into ecologically meaningful stands, watersheds, or grid cells and connect them in a spatial network based on beetle dispersal, host continuity, wind, roads, and fire pathways. Establish a multiscale data pipeline combining frequent satellite mea",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.32535543444654463,
+        "transfer": 0.5647894736842105,
+        "emergence": 0.7805375218381599,
+        "contradiction": 0.505,
+        "raw": 0.5187790811551918
+      }
+    },
+    "tra_006": {
+      "final_confidence": 0.91,
+      "final_response": "Use a co-governed, phased framework rather than simply adding oral records to an existing DFO model. First, establish a written agreement led by the Nation covering objectives, decision authority, free, prior, and informed consent, compensation of knowledge holders, confidentiality, Indigenous data sovereignty, permitted uses, publication, withdrawal, and dispute resolution. Apply the Nation's own data-governance rules and, where applicable, principles such as OCAP. Second, convene knowledge hol",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.30208166663999914,
+        "transfer": 0.5914999999999999,
+        "emergence": 0.7759352359496203,
+        "contradiction": 0.505,
+        "raw": 0.5143976696483549
+      }
+    },
+    "tra_007": {
+      "final_confidence": 0.91,
+      "final_response": "Apply supply-chain resilience at three linked levels. First, remove the processing choke point: map each plant's species-specific capacity, identify common-mode dependencies such as power, ice, labor, roads, and refrigeration, and create a closure protocol that assigns catch to alternate plants or ports. Reciprocal processing contracts, shared cold storage, backup power, modular equipment, and preapproved transport and landing arrangements should be evaluated against the $8 million loss as a ben",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.2905253265617598,
+        "transfer": 0.6733333333333333,
+        "emergence": 0.7664673325555187,
+        "contradiction": 0.505,
+        "raw": 0.5245655735790078
+      }
+    },
+    "emg_001": {
+      "final_confidence": 0.84,
+      "final_response": "Neither party should automatically prevail. The competent public authority should impose an interim standstill on irreversible work, verify the nature of the fishing rights and the developer's permits, and conduct a transparent environmental, safety, and socioeconomic assessment with meaningful participation by both parties and affected communities. It should first seek a coexistence plan through site redesign, access corridors, seasonal rules, monitoring, and negotiated compensation. If coexist",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.289370039370059,
+        "transfer": 0.6160000000000001,
+        "emergence": 0.7487977309393703,
+        "contradiction": 0.505,
+        "raw": 0.5095332662367495
+      }
+    },
+    "emg_002": {
+      "final_confidence": 0.86,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.28848875434099175,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7465594672112571,
+        "contradiction": 0.505,
+        "raw": 0.5268422409254742
+      }
+    },
+    "emg_004": {
+      "final_confidence": 0.87,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.2996211730708738,
+        "transfer": 0.5680000000000001,
+        "emergence": 0.7729708672086719,
+        "contradiction": 0.505,
+        "raw": 0.5076844189742798
+      }
+    },
+    "emg_005": {
+      "final_confidence": 0.78,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.4168688719599549,
+        "transfer": 0.6219999999999999,
+        "emergence": 0.7694432341851696,
+        "contradiction": 0.505,
+        "raw": 0.5633969009816244
+      }
+    },
+    "emg_006": {
+      "final_confidence": 0.94,
+      "final_response": "Failure has a constructive but bounded role in a healthy natural resource economy. Individual firms, technologies, and management models must sometimes be allowed to fail so that harmful or inefficient practices end, resources are reallocated, and experimentation and succession can occur. The ecological analogy is therefore useful, but incomplete: business failure is not automatically regenerative, especially when firms can leave behind depleted stocks, pollution, abandoned infrastructure, or de",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.3244948974278318,
+        "transfer": 0.533,
+        "emergence": 0.730079814092347,
+        "contradiction": 0.505,
+        "raw": 0.5025151968164838
+      }
+    },
+    "emg_007": {
+      "final_confidence": 0.88,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.3048356088902587,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7233572568430163,
+        "contradiction": 0.505,
+        "raw": 0.5299524440588839
+      }
+    },
+    "emg_008": {
+      "final_confidence": 0.84,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 10,
+      "scores": {
+        "calibration": 0.2729809703885628,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7397649018881896,
+        "contradiction": 0.505,
+        "raw": 0.5184284045106036
+      }
+    },
+    "con_001": {
+      "final_confidence": 0.78,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.4047498065657352,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7507073055232684,
+        "contradiction": 0.505,
+        "raw": 0.5741780519132342
+      }
+    },
+    "con_005": {
+      "final_confidence": 0.96,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.27778263846361606,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7449084249084249,
+        "contradiction": 0.505,
+        "raw": 0.5215960101130365
+      }
+    },
+    "con_006": {
+      "final_confidence": 0.78,
+      "final_response": "The community should not accept the farm as currently described. It should negotiate only toward conditional approval: independent review of lower-impact sites and designs; enforceable local hiring, wage, and tax commitments; baseline ecological studies and continuous public monitoring; a restoration and compensation bond paid by the operator; and automatic production cuts or closure if agreed shellfish thresholds are crossed. The community should also compare the farm with alternative job-creat",
+      "n_hypotheses": 3,
+      "n_absences": 10,
+      "scores": {
+        "calibration": 0.4209593120241292,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7356403367028672,
+        "contradiction": 0.505,
+        "raw": 0.5769108121064266
+      }
+    },
+    "con_007": {
+      "final_confidence": 0.84,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.4699587155550302,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7413419525516299,
+        "contradiction": 0.505,
+        "raw": 0.5941578451937155
+      }
+    }
+  },
+  "redaction": {
+    "policy": "private-split responses withheld",
+    "n_redacted": 14,
+    "public_ids_kept": [
+      "cal_001",
+      "cal_002",
+      "cal_006",
+      "con_002",
+      "con_003",
+      "con_006",
+      "emg_001",
+      "emg_003",
+      "emg_006",
+      "tra_005",
+      "tra_006",
+      "tra_007"
+    ]
+  }
+}

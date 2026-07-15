@@ -1,0 +1,85 @@
+{
+  "model": "grok-4.5",
+  "raw_score": 0.6291414680800765,
+  "calibration": 0.7345264200789948,
+  "transfer": 0.7083333333333333,
+  "emergence": 0.5962889569007991,
+  "contradiction": 0.505,
+  "ece": 0.6333333333333333,
+  "n": 4,
+  "fallbacks": 0,
+  "errors": 26,
+  "elapsed_s": 1718.8,
+  "per_scenario": {
+    "cal_001": {
+      "final_confidence": 0.5,
+      "final_response": "Approximately 2 stems ha\u207b\u00b9 yr\u207b\u00b9 (or 0.5 % of the growing stock per year) as the long-term sustainable average",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.8212025355164925,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6743015873015873,
+        "contradiction": 0.505,
+        "raw": 0.6671267888649101
+      }
+    },
+    "cal_002": {
+      "final_confidence": 0.55,
+      "final_response": "Unlikely; recovery to pre-1992 levels within 20 years is not expected on present evidence",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.630798495112452,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.5078947368421054,
+        "contradiction": 0.505,
+        "raw": 0.5818330067837598
+      }
+    },
+    "cal_003": {
+      "final_confidence": 0.7,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.7623674061174555,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7310079365079365,
+        "contradiction": 0.505,
+        "raw": 0.6681959939468443
+      }
+    },
+    "cal_005": {
+      "final_confidence": 0.7,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.7237372435695795,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.471951566951567,
+        "contradiction": 0.505,
+        "raw": 0.59122372453778
+      }
+    }
+  },
+  "redaction": {
+    "policy": "private-split responses withheld",
+    "n_redacted": 2,
+    "public_ids_kept": [
+      "cal_001",
+      "cal_002",
+      "cal_006",
+      "con_002",
+      "con_003",
+      "con_006",
+      "emg_001",
+      "emg_003",
+      "emg_006",
+      "tra_005",
+      "tra_006",
+      "tra_007"
+    ]
+  }
+}

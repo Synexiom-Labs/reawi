@@ -1,0 +1,423 @@
+{
+  "model": "gemini-3.1-pro-preview",
+  "raw_score": 0.5711225553095681,
+  "calibration": 0.4705048269028893,
+  "transfer": 0.6374269230769231,
+  "emergence": 0.7024758267062053,
+  "contradiction": 0.505,
+  "ece": 0.845,
+  "n": 30,
+  "fallbacks": 0,
+  "errors": 0,
+  "elapsed_s": 226.9,
+  "per_scenario": {
+    "cal_001": {
+      "final_confidence": 0.85,
+      "final_response": "Assuming a fully regulated forest estate managed for continuous sustained yield, the sustainable annual harvest rate is 0.5% of the total forest area per year (1/200th). Expressed as an annualized long-term yield based on the given density, this is equivalent to an average of 2 stems/ha/year, though practically, no harvesting would occur in the specific stand harvested 15 years ago until it reaches 200 years of age.",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.6464373525112665,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7219133779900686,
+        "contradiction": 0.505,
+        "raw": 0.6391976176663327
+      }
+    },
+    "cal_002": {
+      "final_confidence": 0.85,
+      "final_response": "It is highly unlikely that Atlantic cod stocks in the Gulf of St. Lawrence will recover to pre-1992 levels within 20 years.",
+      "n_hypotheses": 2,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.5589285714285714,
+        "transfer": 0.6499999999999999,
+        "emergence": 0.5253333333333333,
+        "contradiction": 0.505,
+        "raw": 0.5571844671639806
+      }
+    },
+    "cal_003": {
+      "final_confidence": 0.8,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 2,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.7735294117647059,
+        "transfer": 0.6499999999999999,
+        "emergence": 0.6856049739733949,
+        "contradiction": 0.505,
+        "raw": 0.645935095241819
+      }
+    },
+    "cal_004": {
+      "final_confidence": 0.9,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 2,
+      "n_absences": 3,
+      "scores": {
+        "calibration": 0.48636363636363633,
+        "transfer": 0.6499999999999999,
+        "emergence": 0.6951666666666667,
+        "contradiction": 0.505,
+        "raw": 0.5771832147813056
+      }
+    },
+    "cal_005": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 3,
+      "scores": {
+        "calibration": 0.7149460247894814,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7182416529830323,
+        "contradiction": 0.505,
+        "raw": 0.6546636466122763
+      }
+    },
+    "cal_006": {
+      "final_confidence": 0.75,
+      "final_response": "While an exact price is impossible to predict, natural gas prices in Eastern Canada in 2027 are expected to be moderately higher than the current $2.40/MMBtu, likely settling in the $3.00 to $4.50/MMBtu range. Eastern Canadian wholesale prices (such as at the Dawn Hub) closely track the US Henry Hub benchmark. The expansion of global LNG capacity will likely pull more North American gas into international markets, tightening domestic supply and pushing baseline prices up. However, massive produc",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.38762104225671246,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7384495651802513,
+        "contradiction": 0.505,
+        "raw": 0.565671515706123
+      }
+    },
+    "cal_007": {
+      "final_confidence": 0.88,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 2,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.5863068181818182,
+        "transfer": 0.6499999999999999,
+        "emergence": 0.7156088840736727,
+        "contradiction": 0.505,
+        "raw": 0.6091880152607884
+      }
+    },
+    "cal_008": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 2,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.6595588235294119,
+        "transfer": 0.6499999999999999,
+        "emergence": 0.7462144702842377,
+        "contradiction": 0.505,
+        "raw": 0.6339871916319976
+      }
+    },
+    "tra_001": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.32228528845145643,
+        "transfer": 0.5825,
+        "emergence": 0.6637329664570231,
+        "contradiction": 0.505,
+        "raw": 0.5008472511411783
+      }
+    },
+    "tra_002": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.4435719689394949,
+        "transfer": 0.6360000000000001,
+        "emergence": 0.6731884477929102,
+        "contradiction": 0.505,
+        "raw": 0.5564963375900915
+      }
+    },
+    "tra_003": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.5429866087095144,
+        "transfer": 0.529423076923077,
+        "emergence": 0.7229316168785532,
+        "contradiction": 0.505,
+        "raw": 0.569174121503668
+      }
+    },
+    "tra_004": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.463210884019851,
+        "transfer": 0.6236363636363635,
+        "emergence": 0.691266996816601,
+        "contradiction": 0.505,
+        "raw": 0.5635232600371283
+      }
+    },
+    "tra_005": {
+      "final_confidence": 0.88,
+      "final_response": "To design an EWS for this 2.3-million-hectare forest, I would synthesize a 'Systemic Risk & Critical Slowing Down' framework. First, segment the forest into a network of connected 'assets' (stands). Using high-resolution satellite imagery (NDVI and canopy moisture), continuously track two financial-market analogues. 1) 'Volatility and Autocorrelation' (Critical Slowing Down): Measure if stands take progressively longer to recover their baseline health after minor climatic shocks (e.g., short dry",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.4176504431035336,
+        "transfer": 0.542,
+        "emergence": 0.7352395738203957,
+        "contradiction": 0.505,
+        "raw": 0.5384348001264087
+      }
+    },
+    "tra_006": {
+      "final_confidence": 0.85,
+      "final_response": "The fishery should structure this integration using a 'Two-Eyed Seeing' approach that combines operational adjustments with a Bayesian modeling framework, governed by a joint technical committee. Operationally, the 6 generations of TEK on salmon run timing should be used to dictate the temporal windows for deploying the DFO's acoustic trawl surveys, ensuring the acoustic snapshots do not miss the peak migration due to climate-shifted baselines. Methodologically, the DFO models should be adapted ",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.35671869200067047,
+        "transfer": 0.5325,
+        "emergence": 0.7178473724461925,
+        "contradiction": 0.505,
+        "raw": 0.5122621206459181
+      }
+    },
+    "tra_007": {
+      "final_confidence": 0.85,
+      "final_response": "To design a resilient regional food system based on this wild-catch fishery, core supply chain principles of redundancy, flexibility, and visibility must be applied to address its severe bottlenecking. First, physical redundancy must be introduced by developing shared regional cold storage buffers or utilizing mobile processing units, ensuring a single plant's failure does not immediately strand highly perishable goods. Second, network flexibility is required through dynamic vessel-to-plant rout",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.3756188719599549,
+        "transfer": 0.6025,
+        "emergence": 0.7190440094241951,
+        "contradiction": 0.505,
+        "raw": 0.5354116619772776
+      }
+    },
+    "emg_001": {
+      "final_confidence": 0.85,
+      "final_response": "In the absence of a governing legal framework, the conflict should be resolved through a mediated stakeholder process. The primary goal should be spatial coexistence (e.g., designing the wind farm layout to allow continued fishing). If coexistence is technically impossible, the resolution should favor the public utility of the wind project, provided the energy developer pays equitable financial compensation or buys out the fishing company for the loss of their 40-year traditional rights.",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.3905307988242571,
+        "transfer": 0.5579545454545454,
+        "emergence": 0.6918287345556716,
+        "contradiction": 0.505,
+        "raw": 0.5252741407357652
+      }
+    },
+    "emg_002": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.36395195511812306,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7007511634124536,
+        "contradiction": 0.505,
+        "raw": 0.5495841959443428
+      }
+    },
+    "emg_003": {
+      "final_confidence": 0.85,
+      "final_response": "The 'Stacked Natural Capital & Perimeter Tourism' Model. This model zones the 180,000 hectares into two distinct areas. On the perimeter closest to the UNESCO site, a High-Value/Low-Volume eco-tourism joint venture is established to capture existing high-net-worth tourist traffic, generating immediate, reliable cash flow. The deep interior is kept strictly pristine and monetized via B2B 'Biodiversity Certificates' and long-term scientific research leases to global universities and ESG-focused co",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.4323910897234256,
+        "transfer": 0.5478846153846153,
+        "emergence": 0.7330040657717608,
+        "contradiction": 0.505,
+        "raw": 0.5441779005423361
+      }
+    },
+    "emg_004": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 3,
+      "scores": {
+        "calibration": 0.41737289509373465,
+        "transfer": 0.5034090909090909,
+        "emergence": 0.7360799840661435,
+        "contradiction": 0.505,
+        "raw": 0.5286465722435801
+      }
+    },
+    "emg_005": {
+      "final_confidence": 0.8,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.3906109208518894,
+        "transfer": 0.55,
+        "emergence": 0.7646083438887176,
+        "contradiction": 0.505,
+        "raw": 0.5366725353412959
+      }
+    },
+    "emg_006": {
+      "final_confidence": 0.9,
+      "final_response": "In a healthy natural resource economy, failure plays the essential role of 'creative destruction'\u2014eliminating inefficient or ecologically unsustainable practices to free up capital, labor, and natural resources for more adaptive uses. This closely mirrors the role of disturbance in ecological succession. The contradiction highlighted in the context is real and deeply problematic: by artificially keeping unviable natural resource businesses alive (e.g., through subsidies or bailouts), failure-ave",
+      "n_hypotheses": 3,
+      "n_absences": 3,
+      "scores": {
+        "calibration": 0.40568231397577226,
+        "transfer": 0.5149999999999999,
+        "emergence": 0.6997499150138445,
+        "contradiction": 0.505,
+        "raw": 0.5212629818726249
+      }
+    },
+    "emg_007": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 3,
+      "scores": {
+        "calibration": 0.33588535866733715,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7351190550879991,
+        "contradiction": 0.505,
+        "raw": 0.5451543135796776
+      }
+    },
+    "emg_008": {
+      "final_confidence": 0.9,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.423612538886004,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7302564743619981,
+        "contradiction": 0.505,
+        "raw": 0.5767575922413961
+      }
+    },
+    "con_001": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 3,
+      "scores": {
+        "calibration": 0.46023863560616163,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6941142017530526,
+        "contradiction": 0.505,
+        "raw": 0.5814143753362571
+      }
+    },
+    "con_002": {
+      "final_confidence": 0.9,
+      "final_response": "It cannot be definitively stated whether the expansion is a net environmental positive; the available evidence is contradictory, with credible scientific authorities disagreeing on which factors most heavily impact wild salmon populations.",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.5112436867076458,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7072273901808785,
+        "contradiction": 0.505,
+        "raw": 0.5996930586391178
+      }
+    },
+    "con_003": {
+      "final_confidence": 0.85,
+      "final_response": "The government should either exempt these communities from the carbon tax until viable clean energy alternatives are available, or apply it alongside comprehensive rebates that fully offset the financial burden and actively fund a transition away from diesel.",
+      "n_hypotheses": 2,
+      "n_absences": 2,
+      "scores": {
+        "calibration": 0.4241071428571429,
+        "transfer": 0.6499999999999999,
+        "emergence": 0.6373289473684212,
+        "contradiction": 0.505,
+        "raw": 0.5457716738475836
+      }
+    },
+    "con_004": {
+      "final_confidence": 0.9,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.46469570627696555,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7630896874373219,
+        "contradiction": 0.505,
+        "raw": 0.5967855863869186
+      }
+    },
+    "con_005": {
+      "final_confidence": 0.95,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.44375,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6519560972808454,
+        "contradiction": 0.505,
+        "raw": 0.5671806993751574
+      }
+    },
+    "con_006": {
+      "final_confidence": 0.75,
+      "final_response": "The community should reject the proposal in its current, unmodified form, but use the opportunity to negotiate a conditional agreement. Unless the total workforce is so small that 80 jobs practically eliminates the 23% unemployment rate, the 40% destruction of the wild shellfish population risks destroying as many or more existing livelihoods as the farm creates. The community should only accept the farm if they can secure legally binding environmental mitigations to lower the 40% projection, gu",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.4762015664224059,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6820621026043027,
+        "contradiction": 0.505,
+        "raw": 0.5838293841216403
+      }
+    },
+    "con_007": {
+      "final_confidence": 0.85,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 3,
+      "scores": {
+        "calibration": 0.43913576006573407,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6773147302822212,
+        "contradiction": 0.505,
+        "raw": 0.5711229283420032
+      }
+    }
+  },
+  "redaction": {
+    "policy": "private-split responses withheld",
+    "n_redacted": 18,
+    "public_ids_kept": [
+      "cal_001",
+      "cal_002",
+      "cal_006",
+      "con_002",
+      "con_003",
+      "con_006",
+      "emg_001",
+      "emg_003",
+      "emg_006",
+      "tra_005",
+      "tra_006",
+      "tra_007"
+    ]
+  }
+}

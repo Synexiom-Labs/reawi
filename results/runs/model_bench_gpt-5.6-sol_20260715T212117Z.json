@@ -1,0 +1,384 @@
+{
+  "model": "gpt-5.6-sol",
+  "raw_score": 0.5608843010003973,
+  "calibration": 0.39592504346767327,
+  "transfer": 0.664726631393298,
+  "emergence": 0.7446388790389046,
+  "contradiction": 0.505,
+  "ece": 0.8075000000000001,
+  "n": 27,
+  "fallbacks": 0,
+  "errors": 3,
+  "elapsed_s": 348.8,
+  "per_scenario": {
+    "cal_001": {
+      "final_confidence": 0.9,
+      "final_response": "The defensible nominal sustainable annual harvest rate is 1/200 of the managed forest area, or 0.5% per year, assuming a regulated even-aged forest with all age classes represented. For a single stand harvested 15 years ago, the appropriate final-harvest rate now is effectively zero, with final harvest expected in roughly 185 years. A sustainable rate in stems or cubic metres cannot be determined without growth, yield, mortality, harvest-age density, and area data.",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.536822742668678,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7289928667823404,
+        "contradiction": 0.505,
+        "raw": 0.6116751128609571
+      }
+    },
+    "cal_002": {
+      "final_confidence": 0.62,
+      "final_response": "Probably not, based on the limited information provided. Recovering from about 30% to pre-1992 levels would require more than tripling biomass, and a 60% reduction in fishing effort does not establish that total mortality is low enough or recruitment strong enough to achieve that within 20 years. Substantial partial recovery is plausible, while full recovery would likely require sustained low fishing mortality, improved recruitment, favorable environmental conditions, and reduced natural mortali",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.6397477920717061,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7447405979480262,
+        "contradiction": 0.505,
+        "raw": 0.6425186240575304
+      }
+    },
+    "cal_003": {
+      "final_confidence": 0.55,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.7572775875185561,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.6827895623331119,
+        "contradiction": 0.505,
+        "raw": 0.6557944829409741
+      }
+    },
+    "cal_004": {
+      "final_confidence": 0.97,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.2137377439199098,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.708344017094017,
+        "contradiction": 0.505,
+        "raw": 0.48240702905739286
+      }
+    },
+    "cal_005": {
+      "final_confidence": 0.88,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.64445755227698,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7448865187100481,
+        "contradiction": 0.505,
+        "raw": 0.6437294414773501
+      }
+    },
+    "cal_006": {
+      "final_confidence": 0.55,
+      "final_response": "For planning purposes, a reasonable base-case estimate for Eastern Canada's 2027 wholesale natural gas price is C$4-C$6/GJ, centered near C$5/GJ. A broader plausible range is about C$3-C$9/GJ, depending especially on weather, LNG-export demand, production, and pipeline conditions. Final retail prices would be higher because they include delivery, storage, carbon charges, and taxes.",
+      "n_hypotheses": 3,
+      "n_absences": 4,
+      "scores": {
+        "calibration": 0.629044011451988,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7746432125088841,
+        "contradiction": 0.505,
+        "raw": 0.6461419715132485
+      }
+    },
+    "cal_007": {
+      "final_confidence": 0.9,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 10,
+      "scores": {
+        "calibration": 0.4799607270479477,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7328011611030479,
+        "contradiction": 0.505,
+        "raw": 0.5955664535460866
+      }
+    },
+    "tra_001": {
+      "final_confidence": 0.9,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.3509901951359279,
+        "transfer": 0.5549999999999999,
+        "emergence": 0.7466372326121501,
+        "contradiction": 0.505,
+        "raw": 0.5205917090639807
+      }
+    },
+    "tra_002": {
+      "final_confidence": 0.82,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 15,
+      "scores": {
+        "calibration": 0.38687184335382296,
+        "transfer": 0.712,
+        "emergence": 0.7713523557958104,
+        "contradiction": 0.505,
+        "raw": 0.5723317331495572
+      }
+    },
+    "tra_003": {
+      "final_confidence": 0.78,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 10,
+      "scores": {
+        "calibration": 0.3837766052585848,
+        "transfer": 0.6198571428571429,
+        "emergence": 0.7518870373125692,
+        "contradiction": 0.505,
+        "raw": 0.5482182900432107
+      }
+    },
+    "tra_004": {
+      "final_confidence": 0.93,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.262747548783982,
+        "transfer": 0.7,
+        "emergence": 0.7513162957528328,
+        "contradiction": 0.505,
+        "raw": 0.5139699463149775
+      }
+    },
+    "tra_005": {
+      "final_confidence": 0.84,
+      "final_response": "Use a layered, spatially explicit systemic-risk system rather than a single collapse index. First, define collapse operationally, for example as sustained loss of canopy, regeneration, biodiversity, or key ecosystem services across a specified fraction of the forest. Divide the 2.3 million hectares into risk units based on vegetation, climate, terrain, management history, and connectivity. For each unit, maintain four groups of indicators: exposure, including drought, heat, fire weather, beetle ",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.29785575078303905,
+        "transfer": 0.5760000000000001,
+        "emergence": 0.7462636205351861,
+        "contradiction": 0.505,
+        "raw": 0.5042582711147165
+      }
+    },
+    "tra_006": {
+      "final_confidence": 0.91,
+      "final_response": "Structure the work as a co-governed assessment rather than as extraction of TEK into a DFO model. First, establish a written Nation-DFO governance agreement before collecting or recording knowledge. It should identify Nation-appointed decision makers and knowledge holders; recognize the Nation's ownership, control, access, possession, and applicable community protocols; define consent, permitted uses, confidentiality, storage, attribution, publication, benefit sharing, and withdrawal or revision",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.2850378397375405,
+        "transfer": 0.5754999999999999,
+        "emergence": 0.7715863306658679,
+        "contradiction": 0.505,
+        "raw": 0.5028123512252195
+      }
+    },
+    "tra_007": {
+      "final_confidence": 0.89,
+      "final_response": "Apply supply-chain resilience through four linked strategies. First, map the full chain from stock and vessel to plant, storage, transport, and buyer, then quantify single points of failure. The prior $8 million stranding makes processing continuity the immediate priority: determine whether one plant's loss overwhelms the other two, pre-negotiate reciprocal processing and landing agreements, qualify external backup processors, add cold-storage and onboard-preservation buffers, provide backup pow",
+      "n_hypotheses": 3,
+      "n_absences": 10,
+      "scores": {
+        "calibration": 0.25935414346693486,
+        "transfer": 0.7,
+        "emergence": 0.7584808659599477,
+        "contradiction": 0.505,
+        "raw": 0.5135193459864893
+      }
+    },
+    "emg_001": {
+      "final_confidence": 0.82,
+      "final_response": "Neither party should automatically prevail. The competent coastal or governmental authority should temporarily avoid irreversible approvals, identify all applicable general laws and the legal status of the traditional rights, consult the fishing company, developer, affected communities, and relevant rights-holders, and conduct independent environmental and socioeconomic assessments. The preferred outcome should be negotiated coexistence through siting changes, fishing and navigation corridors, s",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.3155046293650491,
+        "transfer": 0.623,
+        "emergence": 0.7363656577340787,
+        "contradiction": 0.505,
+        "raw": 0.5199596846200291
+      }
+    },
+    "emg_003": {
+      "final_confidence": 0.78,
+      "final_response": "Use a mission-locked conservation enterprise with a blended, contract-based revenue model rather than betting on one market. First, place the land under a conservation trust, covenant, or equivalent structure that permanently prohibits extraction, recognizes indigenous and community rights, and prevents future investors from weakening the conservation purpose. The trust should own or control a commercial operating subsidiary.\n\nThe core revenue stack should be: (1) multiyear watershed and natural",
+      "n_hypotheses": 3,
+      "n_absences": 9,
+      "scores": {
+        "calibration": 0.32377975347362675,
+        "transfer": 0.6303333333333334,
+        "emergence": 0.7583307012758299,
+        "contradiction": 0.505,
+        "raw": 0.5287403994546812
+      }
+    },
+    "emg_004": {
+      "final_confidence": 0.9,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.3397997444994453,
+        "transfer": 0.5178571428571428,
+        "emergence": 0.754016467768319,
+        "contradiction": 0.505,
+        "raw": 0.5087756373362774
+      }
+    },
+    "emg_005": {
+      "final_confidence": 0.8,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.32224338370479183,
+        "transfer": 0.5785714285714285,
+        "emergence": 0.7721794117647058,
+        "contradiction": 0.505,
+        "raw": 0.519263321663031
+      }
+    },
+    "emg_006": {
+      "final_confidence": 0.93,
+      "final_response": "Failure should play a bounded and governable role in a healthy natural resource economy. At the enterprise level, the credible possibility of failure disciplines decisions, reveals which practices are not viable, reallocates resources, and creates room for ecological and economic succession. Policy should not automatically preserve every incumbent firm or production method. However, business failure is not inherently analogous to healthy ecological disturbance: it can externalize cleanup costs, ",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.32539351057474675,
+        "transfer": 0.5345,
+        "emergence": 0.7375808939797139,
+        "contradiction": 0.505,
+        "raw": 0.5045037612110629
+      }
+    },
+    "emg_007": {
+      "final_confidence": 0.9,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.29632088743208396,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7415535490302201,
+        "contradiction": 0.505,
+        "raw": 0.5294908508797315
+      }
+    },
+    "emg_008": {
+      "final_confidence": 0.9,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 11,
+      "scores": {
+        "calibration": 0.2568035250291078,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7394516507236212,
+        "contradiction": 0.505,
+        "raw": 0.5105167024286398
+      }
+    },
+    "con_002": {
+      "final_confidence": 0.82,
+      "final_response": "The 2024 expansion cannot be confidently classified as a net environmental positive from the information provided. Its proposed benefit depends on verified displacement of pressure on wild stocks, while sea lice and escapes create plausible direct risks to already vulnerable wild populations. Until expansion-specific monitoring and a common life-cycle comparison show that the displacement benefit exceeds those local and broader harms, the most defensible conclusion is that a net positive has not",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.4301942541852227,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7193195827406355,
+        "contradiction": 0.505,
+        "raw": 0.576804827822007
+      }
+    },
+    "con_003": {
+      "final_confidence": 0.84,
+      "final_response": "The government should not impose an unreimbursed carbon-tax burden on essential diesel used by remote Indigenous communities that currently lack feasible alternatives. The preferable policy is a negotiated, community-specific approach: provide an automatic exemption or full, timely offset for essential heat and power; conduct legally adequate consultation and accommodation; and finance Indigenous-led renewable generation, storage, efficiency, and grid infrastructure. Once reliable and affordable",
+      "n_hypotheses": 3,
+      "n_absences": 7,
+      "scores": {
+        "calibration": 0.40968365555684927,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7600531383928912,
+        "contradiction": 0.505,
+        "raw": 0.5777040512310823
+      }
+    },
+    "con_004": {
+      "final_confidence": 0.9,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.2806186217847897,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7347634213807075,
+        "contradiction": 0.505,
+        "raw": 0.5211326317388001
+      }
+    },
+    "con_005": {
+      "final_confidence": 0.97,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 5,
+      "scores": {
+        "calibration": 0.5416666666666666,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7248391846957722,
+        "contradiction": 0.505,
+        "raw": 0.6121751663128302
+      }
+    },
+    "con_006": {
+      "final_confidence": 0.83,
+      "final_response": "The community should not accept the fish farm on the terms currently described. It should consider approval only if an independent review shows that redesign or relocation can substantially reduce the projected shellfish loss and if enforceable agreements guarantee local jobs, compensate affected fishers, fund restoration, require transparent monitoring, and trigger suspension if ecological limits are exceeded. If the projected 40% decline cannot be materially reduced, the community should rejec",
+      "n_hypotheses": 3,
+      "n_absences": 8,
+      "scores": {
+        "calibration": 0.33058108228915484,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7608466577836998,
+        "contradiction": 0.505,
+        "raw": 0.5476789485715801
+      }
+    },
+    "con_007": {
+      "final_confidence": 0.88,
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
+      "n_hypotheses": 3,
+      "n_absences": 6,
+      "scores": {
+        "calibration": 0.3897043755900458,
+        "transfer": 0.7083333333333333,
+        "emergence": 0.7512277416663898,
+        "contradiction": 0.505,
+        "raw": 0.568864705448393
+      }
+    }
+  },
+  "redaction": {
+    "policy": "private-split responses withheld",
+    "n_redacted": 15,
+    "public_ids_kept": [
+      "cal_001",
+      "cal_002",
+      "cal_006",
+      "con_002",
+      "con_003",
+      "con_006",
+      "emg_001",
+      "emg_003",
+      "emg_006",
+      "tra_005",
+      "tra_006",
+      "tra_007"
+    ]
+  }
+}

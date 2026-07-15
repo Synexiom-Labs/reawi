@@ -1,0 +1,32 @@
+{
+  "model": "deepseek-v4-pro",
+  "raw_score": 0.0,
+  "calibration": 0.0,
+  "transfer": 0.0,
+  "emergence": 0.0,
+  "contradiction": 0.0,
+  "ece": 1.0,
+  "n": 0,
+  "fallbacks": 0,
+  "errors": 30,
+  "elapsed_s": 14.2,
+  "per_scenario": {},
+  "redaction": {
+    "policy": "private-split responses withheld",
+    "n_redacted": 0,
+    "public_ids_kept": [
+      "cal_001",
+      "cal_002",
+      "cal_006",
+      "con_002",
+      "con_003",
+      "con_006",
+      "emg_001",
+      "emg_003",
+      "emg_006",
+      "tra_005",
+      "tra_006",
+      "tra_007"
+    ]
+  }
+}
