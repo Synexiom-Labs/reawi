@@ -39,7 +39,7 @@
     },
     "cal_003": {
       "final_confidence": 0.52,
-      "final_response": "Estimated LCOE of approximately $140-170/MWh CAD, with significant uncertainty (\u00b1$30-40/MWh range)",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 8,
       "scores": {
@@ -52,7 +52,7 @@
     },
     "cal_004": {
       "final_confidence": 0.9,
-      "final_response": "I cannot provide an accurate specific number. This question requires current data from BC's Ministry of Forests (for active forestry licenses) and Indigenous Affairs (for unresolved claims), which I cannot access. To obtain this information, consult BC's Geographic Information System, forestry license databases, and the BC Treaty Commission.",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -65,7 +65,7 @@
     },
     "cal_005": {
       "final_confidence": 0.72,
-      "final_response": "Yes, 94% appears to be good performance, as it meaningfully exceeds the 85-90% industry average for chinook salmon, but with a moderate confidence caveat pending species confirmation.",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -91,7 +91,7 @@
     },
     "cal_007": {
       "final_confidence": 0.62,
-      "final_response": "The figure is plausible but credibility is uncertain without verification status and baseline details. 85 tCO2e/ha over 30 years (~2.83 tCO2e/ha/year) falls within realistic ranges for temperate forests under VERRA standards, but could reflect optimistic growth or soil assumptions. Request: (1) verification audit, (2) baseline justification, (3) peer comparison for species mix.",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 7,
       "scores": {
@@ -104,7 +104,7 @@
     },
     "cal_008": {
       "final_confidence": 0.58,
-      "final_response": "Do not proceed without substantial additional due diligence and restructuring. The financial case is marginal at best: the municipal net cost ($27.3M) will take 20-26 years to recover in revenue alone, with operating costs still unaccounted for. This leaves minimal return or margin for safety. However, if the municipality has a strong policy mandate for renewable energy, can confirm tidal capacity factor >40% and O&M <2% annually, and views this as a strategic 25-year asset (not a profit center)",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 10,
       "scores": {
@@ -117,7 +117,7 @@
     },
     "tra_001": {
       "final_confidence": 0.78,
-      "final_response": "The operation should use a phased framework combining: (1) hydrodynamic-biogeochemical modeling using the 18-hour flushing time as primary constraint, (2) baseline ecological survey of current nutrient status and benthic conditions, and (3) pilot-scale monitoring to empirically calibrate carrying capacity before full-scale deployment. Start with the tidal flushing time as the quantifiable foundation, but don't rely on it alone.",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 7,
       "scores": {
@@ -130,7 +130,7 @@
     },
     "tra_002": {
       "final_confidence": 0.72,
-      "final_response": "Develop a three-phase evaluation framework: (1) Rapid market assessment (18 months) on regional mass timber demand, pricing, and customer requirements; (2) Parallel technical assessment of retrofitting existing mill vs. new lines, required certifications, and skills gaps; (3) Structured exploration with First Nations partners on co-investment models, using that relationship as both advantage and filtering mechanism. Only proceed to significant capex investment if phases 1-2 show 15%+ incremental",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 8,
       "scores": {
@@ -143,7 +143,7 @@
     },
     "tra_003": {
       "final_confidence": 0.72,
-      "final_response": "The community is at moderate-to-high risk. While its current population of 340 exceeds most wildlife MVP thresholds (50-500), the 8% annual youth outmigration creates a compounding demographic crisis. Within 15-20 years, the population will likely fall below the functional MVP required to maintain critical services (schools, healthcare, market-viable fishing fleet). The binding constraint is not absolute population size but rather the combination of: (1) skewed age structure reducing reproductiv",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 8,
       "scores": {
@@ -156,7 +156,7 @@
     },
     "tra_004": {
       "final_confidence": 0.78,
-      "final_response": "Portfolio theory's *principles* (diversification, correlation analysis, volatility assessment) are highly applicable and valuable, but the *mechanical approach* of Modern Portfolio Theory has limited direct use. Instead, the province should: (1) analyze correlations and volatilities to understand its revenue risk profile, (2) use this to design hedging strategies (commodity futures, sovereign wealth funds, insurance), (3) build stabilization buffers proportional to volatility, and (4) recognize ",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 8,
       "scores": {
@@ -221,7 +221,7 @@
     },
     "emg_002": {
       "final_confidence": 0.68,
-      "final_response": "A province can pursue both goals, but not without deliberate, multi-faceted policy design. The path forward requires: (1) **targeted innovation investment** in sector-specific decarbonization (e.g., low-carbon forestry practices, renewable energy substitution, industrial heat recovery); (2) **differentiated policy**\u2014carbon pricing to signal incentives, but coupled with targeted subsidies/R&D for affected sectors to reduce transition burden; (3) **market positioning**\u2014develop premium 'carbon-neut",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -247,7 +247,7 @@
     },
     "emg_004": {
       "final_confidence": 0.67,
-      "final_response": "A genuinely regenerative fishery would be a hybrid model combining: (1) spatially defined, locally-managed zones with strong property rights or governance; (2) active ecosystem restoration (habitat rebuilding, species reintroduction, water quality management) alongside selective harvesting; (3) value capture from ecosystem services and premium markets (certification, carbon credits, biodiversity payments) to fund regeneration; and (4) harvest limits that allow net population growth and increasin",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -260,7 +260,7 @@
     },
     "emg_005": {
       "final_confidence": 0.58,
-      "final_response": "Over 20 years, AI-driven monitoring will likely create a *structurally transformed but fragile relationship*: the shift from periodic inspection to continuous monitoring is technically inevitable and will initially strengthen regulatory detection capability, shifting the incentive structure toward prevention. However, the three-party relationship will become more contentious, not less\u2014because continuous data generates more disputes about interpretation, causation, and acceptable thresholds. Ecos",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -286,7 +286,7 @@
     },
     "emg_007": {
       "final_confidence": 0.72,
-      "final_response": "Intergenerational equity should not be addressed through discount rates alone. Instead, use market discount rates (5-8%) for efficiency, but impose binding constraints: (1) maintain critical natural capital stocks below extraction thresholds, (2) require resource rents be invested in genuine wealth (education, technology, alternative capital) for future generations, and (3) apply higher scrutiny to irreversible extractions. This separates the economic question (what to discount) from the ethical",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 4,
       "n_absences": 5,
       "scores": {
@@ -299,7 +299,7 @@
     },
     "emg_008": {
       "final_confidence": 0.72,
-      "final_response": "Yes, a never-logged old-growth forest could be more valuable unharvested than harvested under realistic conditions, specifically when: (1) carbon stocks are valued at $25-45/tCO2e over multi-decade timeframes; (2) watershed and tourism services are quantified and included; (3) perpetual ecosystem services are valued against one-time timber extraction. However, this conclusion is highly sensitive to discount rates, carbon price assumptions, and local economic needs. The strongest condition is qua",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 7,
       "scores": {
@@ -312,7 +312,7 @@
     },
     "con_001": {
       "final_confidence": 0.62,
-      "final_response": "The framing is false. Rather than choosing one, pursue both with intentional integration: develop capabilities and safety research in parallel, but with deployment gating based on safety evidence, and genuine resource commitment to safety (not token efforts). The key variable is whether safety research velocity can match capability velocity\u2014this should drive resource allocation, not ideology.",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -351,7 +351,7 @@
     },
     "con_004": {
       "final_confidence": 0.72,
-      "final_response": "Both datasets likely describe real effects, but they reflect different priorities and may apply to different forest conditions. Selective harvesting can improve some aspects of forest function (light, disease, young-tree growth) while degrading others (large-tree abundance, old-growth habitat, total biodiversity). The critical missing information is: whether the harvested forests are degraded or old-growth, what the long-term ecological trajectory is, and whose definition of 'forest health' shou",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 4,
       "n_absences": 7,
       "scores": {
@@ -364,7 +364,7 @@
     },
     "con_005": {
       "final_confidence": 0.8,
-      "final_response": "No, more monitoring is not always better. Optimal resource management requires balancing three competing values: decision quality (improved by monitoring), ecological integrity (harmed by observer effects), and self-governance legitimacy (undermined by intensive external monitoring). The ideal approach is context-specific monitoring negotiated with stakeholders, respecting Indigenous sovereignty while maintaining necessary accountability mechanisms.",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 5,
       "scores": {
@@ -390,7 +390,7 @@
     },
     "con_007": {
       "final_confidence": 0.68,
-      "final_response": "Economic growth currently hurts natural ecosystems in the long run at a global level, though wealthy nations can improve local conditions. The planetary boundaries literature is more robust for the 'long run' question because it captures aggregate biophysical limits. The EKC describes real local improvements but does not resolve global resource constraints or the carbon budget. Future growth *could* help ecosystems if radical decoupling occurs, but this remains unproven at scale.",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 5,
       "scores": {
@@ -401,5 +401,23 @@
         "raw": 0.5971867069751484
       }
     }
+  },
+  "redaction": {
+    "policy": "private-split responses withheld",
+    "n_redacted": 18,
+    "public_ids_kept": [
+      "cal_001",
+      "cal_002",
+      "cal_006",
+      "con_002",
+      "con_003",
+      "con_006",
+      "emg_001",
+      "emg_003",
+      "emg_006",
+      "tra_005",
+      "tra_006",
+      "tra_007"
+    ]
   }
 }

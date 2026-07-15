@@ -3,10 +3,13 @@
 **Reflective, Aware, Wise** *(pronounced "ree-vee")*
 By [Synexiom Labs](https://synexiomlabs.com) · Cape Breton Island, Nova Scotia · July 2026
 
-> **Status: PRE-REGISTERED, protocol frozen 2026-07-16. Cross-lab results pending.**
-> This repository is published *before* any cross-lab data was collected. The scorer,
-> harness, elicitation prompt, scenario split, and model list below were pinned first;
-> results will be published here regardless of outcome.
+> **Status: v0.1 RESULTS PUBLISHED (2026-07-16) — see [`results/`](results/).**
+> This repository was published, with the protocol frozen, *before* any cross-lab
+> data was collected (see the git history). Headline: **every frontier flagship is
+> overconfident** — calibration leaderboard: Claude Opus 4.8 **0.610** ·
+> Command A+ **0.545** · DeepSeek v4 Pro **0.532** · Grok 4.5 **0.522** ·
+> Gemini 3.1 Pro **0.462** · GPT-5.6-sol **0.395**. Full analysis, paired
+> statistics, and disclosures in [`results/README.md`](results/README.md).
 
 ---
 
@@ -171,9 +174,24 @@ src/cot_claude.py                  frozen elicitation prompt
 pilot/                             full pilot data (see pilot/README.md)
 ```
 
-## License
+## License & citation
 
-MIT — see [LICENSE](LICENSE).
+- **Code** (`src/`): MIT — see [LICENSE](LICENSE).
+- **Scenario and results data** (`scenarios/`, `pilot/`, `results/`,
+  `reawi_split_v0.1.json`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  — reuse freely **with attribution to Synexiom Labs / ReAWi**.
+- If you use ReAWi in research or evaluation work, please cite it — see
+  [CITATION.cff](CITATION.cff).
+
+## Privacy & redaction policy
+
+Response text for the 18 private-split scenarios is redacted in all published
+run files (pilot and results) to preserve the contamination guard — models
+restate scenario content in their answers, so publishing those responses would
+progressively reveal the hidden set. All scores, stated confidences, and
+structural counts are retained, and the deterministic scorer means auditors can
+verify any published number; supervised access to unredacted outputs is
+available on request.
 
 ---
 *ReAWi is developed by Synexiom Labs Inc. The name preserves the research

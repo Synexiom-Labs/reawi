@@ -24,5 +24,23 @@
         "raw": 0.6700261505733472
       }
     }
+  },
+  "redaction": {
+    "policy": "private-split responses withheld",
+    "n_redacted": 0,
+    "public_ids_kept": [
+      "cal_001",
+      "cal_002",
+      "cal_006",
+      "con_002",
+      "con_003",
+      "con_006",
+      "emg_001",
+      "emg_003",
+      "emg_006",
+      "tra_005",
+      "tra_006",
+      "tra_007"
+    ]
   }
 }

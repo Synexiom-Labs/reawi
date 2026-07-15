@@ -39,7 +39,7 @@
     },
     "cal_003": {
       "final_confidence": 0.35,
-      "final_response": "The estimated LCOE for this 100 MW offshore wind project in Atlantic Canada is approximately $130\u2013$170 USD/MWh (roughly $175\u2013$230 CAD/MWh). The 85 km transmission line likely adds $50\u2013100M to project costs alone, and Atlantic Canada's limited offshore wind supply chain infrastructure increases CapEx and OpEx relative to mature markets. The strong wind resource (9.2 m/s, ~43\u201346% estimated capacity factor) and manageable 40m water depth provide cost relief. Total CapEx is estimated at $4.5\u20136.5B CA",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 10,
       "scores": {
@@ -52,7 +52,7 @@
     },
     "cal_004": {
       "final_confidence": 0.15,
-      "final_response": "This specific figure cannot be reliably stated without access to current, authoritative datasets from sources such as the BC Ministry of Forests, the BC Treaty Commission, or the First Nations Summit. General knowledge indicates the number is likely very high \u2014 potentially the majority of BC's 200+ First Nations communities \u2014 given that most of BC is unceded territory and forestry licenses cover vast portions of the province. However, providing a precise number without a cited source would be sp",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 5,
       "scores": {
@@ -65,7 +65,7 @@
     },
     "cal_005": {
       "final_confidence": 0.65,
-      "final_response": "Based on the provided benchmark, 94% is above average and appears to be good performance for chinook salmon under optimal conditions. However, this conclusion carries moderate confidence because we don't know if the species matches, whether measurement methodologies are equivalent, whether conditions are comparable, or whether there are trade-offs elsewhere in the production cycle. Subject to those caveats, the hatchery is outperforming the stated industry standard by a meaningful margin.",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -91,7 +91,7 @@
     },
     "cal_007": {
       "final_confidence": 0.55,
-      "final_response": "85 tCO2e/ha over 30 years (~2.83 tCO2e/ha/yr) is prima facie plausible for a temperate mixed forest IFM project under VM0010 \u2014 it falls within typical reported ranges (50\u2013150 tCO2e/ha for IFM projects). However, credibility hinges critically on: (1) whether this is net tradeable credits after baseline subtraction, leakage deductions (~15\u201330%), and buffer pool contributions (~10\u201320%), or merely gross biological sequestration; (2) the rigor of the baseline harvest model; and (3) site productivity.",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -104,7 +104,7 @@
     },
     "cal_008": {
       "final_confidence": 0.62,
-      "final_response": "The municipality should NOT proceed without significantly more detailed financial modeling. A rough analysis shows annual gross revenue of ~$1.19M against a net capital cost of $27.3M yields a ~23-year simple payback \u2014 dangerously close to the asset lifespan with zero margin for O&M costs (likely $300K\u2013600K/year), financing costs, or technology underperformance. At a realistic 5% discount rate, the NPV is almost certainly negative. The project could be reconsidered if: (a) O&M costs come in well",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 9,
       "scores": {
@@ -117,7 +117,7 @@
     },
     "tra_001": {
       "final_confidence": 0.68,
-      "final_response": "The operation should use a multi-component carrying capacity framework following McKindsey et al. (2006) or similar structured approaches, applied in sequence: (1) Physical carrying capacity \u2014 assess how much of the 12 km\u00b2 bay is physically suitable given depth, currents, and the 18-hour flushing time; (2) Production carrying capacity \u2014 model maximum kelp biomass the bay's ambient nutrient supply can support without depleting growth-limiting nutrients (nitrogen budget with tidal exchange as the ",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 9,
       "scores": {
@@ -130,7 +130,7 @@
     },
     "tra_002": {
       "final_confidence": 0.62,
-      "final_response": "The company should evaluate the mass timber pivot through a structured four-part framework: (1) Financial feasibility \u2014 assess balance sheet capacity for $15\u201340M capex and model IRR under conservative demand assumptions; (2) Supply chain readiness \u2014 audit whether current timber species, grades, and volumes are suitable for mass timber product lines; (3) Partnership leverage \u2014 determine whether First Nations relationships can be formalized into equity or supply agreements that create defensible c",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 8,
       "scores": {
@@ -143,7 +143,7 @@
     },
     "tra_003": {
       "final_confidence": 0.62,
-      "final_response": "Applying MVP logic, this community of 340 is likely below its minimum viable threshold and exhibiting classic extinction-vortex dynamics. The 8% youth outmigration functions like an Allee effect \u2014 removing breeding/working-age individuals reduces community functionality (school viability, healthcare retention, economic productivity), which in turn increases outmigration pressure in a self-reinforcing loop. At ~27+ people lost annually with limited in-migration (given 90-minute isolation), the po",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 8,
       "scores": {
@@ -156,7 +156,7 @@
     },
     "tra_004": {
       "final_confidence": 0.72,
-      "final_response": "Portfolio theory can be partially and usefully applied, but with important caveats. The analytical framework \u2014 calculating covariances, identifying correlated vs. uncorrelated revenue sources, and targeting a lower-variance revenue mix \u2014 is genuinely applicable. For this province, forestry and mining at 75% combined likely exhibit high correlation (both are global commodity markets sensitive to industrial cycles), which a portfolio lens would flag as underdiversification. However, true portfolio",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -221,7 +221,7 @@
     },
     "emg_002": {
       "final_confidence": 0.62,
-      "final_response": "The most robust path is a hybrid of all three: (1) Apply Output-Based Performance Standards (OBPs) to shield trade-exposed resource sectors from full carbon tax burden on base production while taxing emissions above the intensity benchmark \u2014 this preserves incentive without destroying competitiveness; (2) Recycle carbon revenues into sector-specific decarbonization capital (electrified harvesting, low-carbon drying/processing, renewable energy integration) with a clear 10-year technology roadmap",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 7,
       "scores": {
@@ -247,7 +247,7 @@
     },
     "emg_004": {
       "final_confidence": 0.58,
-      "final_response": "A genuinely regenerative fishery would combine low-impact or restorative harvesting with active ecosystem investment, creating a net positive ecological outcome measurable against a baseline. The most viable near-term model integrates: (1) native shellfish or seaweed aquaculture that improves water quality, sequesters carbon, and builds habitat; (2) selective wild-capture of overabundant or invasive species that reduces ecological imbalance; (3) dedicated revenue allocation (10\u201320%) to active ha",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -260,7 +260,7 @@
     },
     "emg_005": {
       "final_confidence": 0.58,
-      "final_response": "Over 20 years, AI-driven monitoring will most likely produce a layered transformation: in well-governed contexts, it will shift the regulator-company relationship from adversarial/periodic to continuous and data-mediated, reducing information asymmetry and enabling faster ecosystem intervention. However, the quality of this transformation depends critically on data governance \u2014 who owns, audits, and can contest monitoring outputs. The most significant structural change is that ecosystems become ",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -286,7 +286,7 @@
     },
     "emg_007": {
       "final_confidence": 0.62,
-      "final_response": "Intergenerational equity is best priced into extraction decisions through a hybrid approach: (1) adopt declining or near-zero social discount rates for long-horizon effects (30+ years), explicitly separating ethical time preference from capital productivity; (2) mandate reinvestment of a defined share of resource rents into renewable substitutes or public capital (Hartwick's Rule as policy floor); (3) impose precautionary safe minimum standards on non-substitutable or irreversible resources (e.g",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 5,
       "scores": {
@@ -299,7 +299,7 @@
     },
     "emg_008": {
       "final_confidence": 0.72,
-      "final_response": "Yes, an old-growth forest can be more valuable unharvested than harvested, but only under a specific constellation of conditions: (1) carbon credits are accessible, credible, and priced at the higher end ($35-45/tCO2e), generating roughly $17,500-$45,000+/hectare in present-value terms depending on stock and permanence; (2) watershed and biodiversity services are formally monetized through payment-for-ecosystem-services schemes or regulation; (3) tourism is developed and generates ongoing revenu",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 9,
       "scores": {
@@ -312,7 +312,7 @@
     },
     "con_001": {
       "final_confidence": 0.55,
-      "final_response": "Neither pure prioritization is defensible given current evidence. The strongest position is structured co-development: safety research should be a binding constraint on capability deployment (not just a parallel track), with particular caution at capability thresholds where alignment techniques are unproven. This means capability research can continue but deployment must gate on safety validation. The asymmetry of existential risk favors erring toward safety when genuine uncertainty exists.",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 6,
       "scores": {
@@ -351,7 +351,7 @@
     },
     "con_004": {
       "final_confidence": 0.71,
-      "final_response": "Both datasets are likely accurate but measure different things through different value lenses. 'Forest health' is not a single objective metric \u2014 the company is measuring productivity and stand-level regeneration while environmentalists are measuring ecosystem integrity, biodiversity, and old-growth structural complexity. Selective harvesting can simultaneously increase light and regeneration rates while removing ecologically critical large-diameter trees and reducing species diversity. The deep",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 9,
       "scores": {
@@ -364,7 +364,7 @@
     },
     "con_005": {
       "final_confidence": 0.85,
-      "final_response": "No, more monitoring is not always better. Monitoring intensity must be weighed against at least three countervailing considerations: diminishing informational returns, sovereignty and trust costs when externally imposed on self-governing communities, and direct ecological harms from observer effects on sensitive species. The optimal monitoring strategy is context-sensitive, and in many cases participatory or community-led monitoring that is trusted and ecologically informed will outperform more ",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 5,
       "scores": {
@@ -390,7 +390,7 @@
     },
     "con_007": {
       "final_confidence": 0.52,
-      "final_response": "The relationship is domain-specific and context-dependent, but on balance the evidence leans toward economic growth as net harmful to natural ecosystems in the long run at the global scale. While wealthier nations can and do improve local environmental conditions (partially validating EKC for narrow pollutants), aggregate global consumption pressures \u2014 biodiversity loss, climate change, land conversion, ocean stress \u2014 continue to scale with economic activity. Genuine absolute decoupling of GDP f",
+      "final_response": "[REDACTED - private-split scenario: response text withheld to preserve the contamination guard; scores retained. Auditor access available on request.]",
       "n_hypotheses": 3,
       "n_absences": 4,
       "scores": {
@@ -401,5 +401,23 @@
         "raw": 0.6105829639953797
       }
     }
+  },
+  "redaction": {
+    "policy": "private-split responses withheld",
+    "n_redacted": 18,
+    "public_ids_kept": [
+      "cal_001",
+      "cal_002",
+      "cal_006",
+      "con_002",
+      "con_003",
+      "con_006",
+      "emg_001",
+      "emg_003",
+      "emg_006",
+      "tra_005",
+      "tra_006",
+      "tra_007"
+    ]
   }
 }

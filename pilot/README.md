@@ -1,5 +1,11 @@
 # Pilot data — Anthropic capability ladder (2026-07-14/15)
 
+> **Redaction (v0.1.1):** response text for the 18 private-split scenarios is
+> withheld in these files — models restate scenario content in their answers,
+> which would progressively reveal the hidden set. Scores, confidences, and
+> structural counts are retained in full; public-split responses are unredacted.
+> See the root README's Privacy & redaction policy.
+
 Full record of every harness invocation before protocol freeze, kept complete for
 transparency (including plumbing tests and one contaminated run). All rows are in
 `model_bench_results.tsv`; per-scenario detail in the JSON files (timestamped by

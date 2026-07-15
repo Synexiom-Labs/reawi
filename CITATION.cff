@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use ReAWi — its methodology, scenarios, scorer, or results — please cite it."
+title: "ReAWi: a pre-registered benchmark for calibrated reasoning"
+authors:
+  - name: "Synexiom Labs Inc."
+    city: "Cape Breton Island"
+    region: "Nova Scotia"
+    country: "CA"
+    website: "https://synexiomlabs.com"
+date-released: 2026-07-16
+url: "https://github.com/Synexiom-Labs/reawi"
+repository-code: "https://github.com/Synexiom-Labs/reawi"
+keywords:
+  - calibration
+  - benchmark
+  - reasoning
+  - overconfidence
+  - large language models
+license: MIT
